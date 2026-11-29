@@ -169,9 +169,9 @@
   "sym": "BTC",
   "ko": "비트코인",
   "market": "upbit",
-  "date": "2026-11-27",
+  "date": "2026-11-29",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 30 · 하락 12",
+  "votes": "52개 모델 중 상승 26 · 하락 12",
   "rank": null,
   "today": true
  },
@@ -195,7 +195,7 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 23 · 하락 24",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "삼성전자",
