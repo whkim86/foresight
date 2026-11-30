@@ -55,25 +55,14 @@
   "today": true
  },
  {
-  "slug": "INTUIT",
-  "sym": "INTUIT",
-  "ko": "인튜이트",
+  "slug": "CONSTELLATION_ENERGY",
+  "sym": "CONSTELLATION_ENERGY",
+  "ko": "컨스텔레이션 에너지",
   "market": "nasdaq",
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 41개가 상승",
+  "votes": "52개 모델 중 35개가 상승",
   "rank": 1,
-  "today": true
- },
- {
-  "slug": "MICRON",
-  "sym": "MICRON",
-  "ko": "마이크론",
-  "market": "nasdaq",
-  "date": "2026-11-28",
-  "verdict": "상승",
-  "votes": "52개 모델 중 18개가 상승",
-  "rank": 2,
   "today": true
  },
  {
@@ -81,10 +70,10 @@
   "sym": "BITMINE",
   "ko": "비트마인",
   "market": "nasdaq",
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
-  "rank": 3,
+  "votes": "52개 모델 중 44개가 상승",
+  "rank": 2,
   "today": true
  },
  {
@@ -92,20 +81,31 @@
   "sym": "CIRCLE",
   "ko": "서클",
   "market": "nasdaq",
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "MICROSOFT",
+  "sym": "MICROSOFT",
+  "ko": "마이크로소프트",
+  "market": "nasdaq",
+  "date": "2026-12-01",
+  "verdict": "상승",
+  "votes": "52개 모델 중 33개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "APPLIED_MATERIALS",
-  "sym": "APPLIED_MATERIALS",
-  "ko": "어플라이드 머티리얼즈",
+  "slug": "INTUIT",
+  "sym": "INTUIT",
+  "ko": "인튜이트",
   "market": "nasdaq",
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 33개가 상승",
+  "votes": "52개 모델 중 25개가 상승",
   "rank": 5,
   "today": true
  },
@@ -195,7 +195,7 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 12",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "NVIDIA",
@@ -224,11 +224,11 @@
   "sym": "005930",
   "ko": "삼성전자",
   "market": "kospi",
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 26 · 하락 17",
+  "votes": "52개 모델 중 상승 18 · 하락 23",
   "rank": null,
-  "today": false
+  "today": true
  },
  {
   "slug": "ETH",
@@ -261,6 +261,28 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 17 · 하락 25",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "MICRON",
+  "sym": "MICRON",
+  "ko": "마이크론",
+  "market": "nasdaq",
+  "date": "2026-11-28",
+  "verdict": "상승",
+  "votes": "52개 모델 중 18개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "APPLIED_MATERIALS",
+  "sym": "APPLIED_MATERIALS",
+  "ko": "어플라이드 머티리얼즈",
+  "market": "nasdaq",
+  "date": "2026-11-28",
+  "verdict": "상승",
+  "votes": "52개 모델 중 33개가 상승",
+  "rank": 5,
   "today": false
  },
  {
