@@ -206,16 +206,16 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 17",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "ETH",
   "sym": "ETH",
   "ko": "이더리움",
   "market": "upbit",
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 28 · 하락 14",
+  "votes": "52개 모델 중 상승 17 · 하락 21",
   "rank": null,
   "today": true
  },
@@ -239,7 +239,7 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 17 · 하락 25",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "AVNT",
