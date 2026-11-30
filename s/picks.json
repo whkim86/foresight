@@ -110,25 +110,36 @@
   "today": true
  },
  {
-  "slug": "KB금융",
-  "sym": "KB금융",
+  "slug": "JB금융지주",
+  "sym": "JB금융지주",
   "ko": "",
   "market": "kospi",
-  "date": "2026-11-28",
-  "verdict": "상승",
-  "votes": "52개 모델 중 39개가 상승",
+  "date": "2026-12-01",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 1,
   "today": true
  },
  {
-  "slug": "BNK금융지주",
-  "sym": "BNK금융지주",
+  "slug": "KB금융",
+  "sym": "KB금융",
   "ko": "",
   "market": "kospi",
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 42개가 상승",
+  "votes": "52개 모델 중 34개가 상승",
   "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "LG유플러스",
+  "sym": "LG유플러스",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-01",
+  "verdict": "상승",
+  "votes": "52개 모델 중 37개가 상승",
+  "rank": 3,
   "today": true
  },
  {
@@ -136,32 +147,43 @@
   "sym": "KODEX골드선물H",
   "ko": "",
   "market": "kospi",
-  "date": "2026-11-28",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "삼성중공업",
-  "sym": "삼성중공업",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 43개가 상승",
+  "votes": "52개 모델 중 33개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "현대건설",
-  "sym": "현대건설",
+  "slug": "BNK금융지주",
+  "sym": "BNK금융지주",
   "ko": "",
   "market": "kospi",
-  "date": "2026-11-28",
-  "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
+  "date": "2026-12-01",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
+  "today": true
+ },
+ {
+  "slug": "KOSPI",
+  "sym": "KOSPI",
+  "ko": "코스피",
+  "market": "index",
+  "date": "2026-12-01",
+  "verdict": "상승",
+  "votes": "52개 모델 중 상승 10 · 하락 24",
+  "rank": null,
+  "today": true
+ },
+ {
+  "slug": "KOSDAQ",
+  "sym": "KOSDAQ",
+  "ko": "코스닥",
+  "market": "index",
+  "date": "2026-12-01",
+  "verdict": "상승",
+  "votes": "52개 모델 중 상승 22 · 하락 15",
+  "rank": null,
   "today": true
  },
  {
@@ -239,6 +261,28 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 17 · 하락 25",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "삼성중공업",
+  "sym": "삼성중공업",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-11-28",
+  "verdict": "상승",
+  "votes": "52개 모델 중 43개가 상승",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "현대건설",
+  "sym": "현대건설",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-11-28",
+  "verdict": "상승",
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 5,
   "today": false
  },
  {
@@ -404,28 +448,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 37개가 상승",
   "rank": 4,
-  "today": false
- },
- {
-  "slug": "KOSPI",
-  "sym": "KOSPI",
-  "ko": "코스피",
-  "market": "index",
-  "date": "2026-11-27",
-  "verdict": "상승",
-  "votes": "52개 모델 중 상승 37 · 하락 5",
-  "rank": null,
-  "today": false
- },
- {
-  "slug": "KOSDAQ",
-  "sym": "KOSDAQ",
-  "ko": "코스닥",
-  "market": "index",
-  "date": "2026-11-27",
-  "verdict": "상승",
-  "votes": "52개 모델 중 상승 33 · 하락 3",
-  "rank": null,
   "today": false
  },
  {
