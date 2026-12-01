@@ -86,6 +86,7 @@ section+section{margin-top:40px}
 .seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:999px;padding:2px;gap:2px;flex-wrap:wrap}
 .seg button{border:0;background:transparent;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:500}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.pseg{display:flex;margin:6px 0 4px;border-radius:12px}.pseg[hidden]{display:none}
 .meta{font-size:13px;color:var(--muted);margin-bottom:6px}
 .chart{position:relative;touch-action:pan-y}
 .chart svg{display:block;width:100%;height:auto;overflow:visible}
@@ -401,7 +402,7 @@ function reading(a,co,pd){
 }
 
 /* ---------- state ---------- */
-var DATA=null, cur=null, state={pred:null,filter:'all',q:'',alt:null,src:'내장 데이터'};
+var DATA=null, cur=null, state={pred:null,filter:'all',q:'',alt:null,src:'내장 데이터',pk:'',ps:'all'};
 var panels={};
 function setPred(pd){
   state.pred=pd;
@@ -417,15 +418,23 @@ function altNames(){ var ms={}; CFG.mains.forEach(function(m){ms[m]=1}); var r=[
 var VORDER={up:0,mx:1,dn:2,hold:3,stale:4};
 /* 🧩 패턴순 (2026-11-22): long-chart.js 가 읽는 rules/index.json 의 pat = {종목:[점수,'상승 깃발 완성',[경고]]} */
 var PAT={}, PATP=null;
-function loadPat(){ if(!PATP&&window.portalRulesIndex){ PATP=window.portalRulesIndex().then(function(i){PAT=(i&&i.pat)||{}; if(cur) renderPicker();}).catch(function(){}); } }
+/* 🧩 패턴 필터 (2026-12-02): index.json 의 pats = {종목:[[패턴, 'u'|'d', 1=완성/0=근접], ...]} — 차트 위 패턴 칩 줄과 같은 기준 */
+var PATS={};
+function loadPat(){ if(!PATP&&window.portalRulesIndex){ PATP=window.portalRulesIndex().then(function(i){PAT=(i&&i.pat)||{}; PATS=(i&&i.pats)||{}; if(cur) renderPicker();}).catch(function(){}); } }
+function hasPats(){ for(var k in PATS) return true; return false; }
+function patOk(x){ return state.ps==='all'||(state.ps==='done')===(x[2]===1); }
+function patHits(k){ return (PATS[k]||[]).filter(function(x){ return (!state.pk||x[0]===state.pk)&&patOk(x); }); }
+function patScore(k){ var h=patHits(k), d=h.some(function(x){return x[2]===1}); return (d?1000:0)+(PAT[k]?PAT[k][0]:0); }
 function altList(){
   var q=state.q.trim().toUpperCase();
   return altNames().filter(function(k){
     var v=cur.an.get(k).verdict;
+    if(state.filter==='pat'&&hasPats()) return patHits(k).length>0&&(!q||k.toUpperCase().indexOf(q)>=0||(window.portalNameHit&&window.portalNameHit(k,q)));
     if(state.filter==='pat') return !!PAT[k];
     if(state.filter!=='all'&&v!==state.filter) return false;
     return !q||k.toUpperCase().indexOf(q)>=0||(window.portalNameHit&&window.portalNameHit(k,q));
   }).sort(function(x,y){
+    if(state.filter==='pat'&&hasPats()) return patScore(y)-patScore(x)||(x<y?-1:1);
     if(state.filter==='pat') return PAT[y][0]-PAT[x][0];
     var ax=cur.an.get(x), ay=cur.an.get(y);
     if(VORDER[ax.verdict]!==VORDER[ay.verdict]) return VORDER[ax.verdict]-VORDER[ay.verdict];
@@ -692,6 +701,7 @@ function renderAll(){
   });
   h+='<section aria-labelledby="alt-h"><div class="sec-head"><h2 id="alt-h">'+CFG.noun+'</h2><p>'+CFG.noun+'을 고르면 위와 같은 차트와 D+1 해석이 나옵니다</p></div>';
   h+='<div class="picker"><div class="pick-row"><label class="coinpick">'+CFG.noun+' 검색<input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="예: '+CFG.example+'"></label><div class="seg" id="flt" role="group" aria-label="D+1 판단별 보기"></div></div>';
+  h+='<div class="seg pseg" id="pflt" role="group" aria-label="차트 패턴별 보기" hidden></div>';
   h+='<div class="coinlist" id="coinlist"></div>';
   h+='<div class="keyrow"><span><i style="background:var(--up)"></i>상승</span><span><i style="background:#E0A020"></i>혼돈</span><span><i style="background:var(--dn)"></i>하락</span><span><i style="background:var(--hold-ink)"></i>보류(실제값 없음), 지연(D+1 날짜 어긋남)</span></div></div>';
   h+='<div class="panel" id="pAlt"></div></section>';
@@ -701,6 +711,7 @@ function renderAll(){
   panels.alt=Panel($('#pAlt'));
   $('#q').oninput=function(){ state.q=this.value; renderPicker(); };
   $('#flt').onclick=function(ev){ var b=ev.target.closest('button'); if(!b) return; state.filter=b.dataset.f; renderPicker(); };
+  $('#pflt').onclick=function(ev){ var b=ev.target.closest('button'); if(!b) return; if(b.dataset.ps) state.ps=b.dataset.ps; else state.pk=(state.pk===b.dataset.pk?'':b.dataset.pk); renderPicker(); };
   $('#coinlist').onclick=function(ev){ var b=ev.target.closest('button[data-coin]'); if(!b) return; selectAlt(b.dataset.coin); };
   renderPicker();
   if(state.alt) selectAlt(state.alt);
@@ -708,13 +719,29 @@ function renderAll(){
 }
 function renderPicker(){
   var c=counts(), F=[['all','전체'],['up','상승'],['mx','혼돈'],['dn','하락'],['hold','보류'],['stale','지연']];
-  loadPat(); c.pat=altNames().filter(function(k){return PAT[k]}).length; F.push(['pat','🧩 패턴']);
+  loadPat(); c.pat=altNames().filter(function(k){return PAT[k]||PATS[k]}).length; F.push(['pat','🧩 패턴']);
+  renderPatChips();
   $('#flt').innerHTML=F.filter(function(f){return f[0]==='all'||c[f[0]]>0}).map(function(f){return '<button data-f="'+f[0]+'" aria-pressed="'+(state.filter===f[0])+'">'+f[1]+' '+c[f[0]]+'</button>'}).join('');
   var list=altList();
   $('#coinlist').innerHTML=list.length?list.map(function(k){
     var v=cur.an.get(k).verdict;
-    return '<button class="cc '+v+'" data-coin="'+esc(k)+'" aria-pressed="'+(k===state.alt)+'">'+esc(k)+(state.filter==='pat'&&PAT[k]?' <small>'+esc(PAT[k][1])+'</small>':'')+'</button>';
+    var tag=state.filter!=='pat'?'':hasPats()?patHits(k).slice(0,2).map(function(x){return x[0]+' '+(x[2]?'완성':'근접')}).join(' · '):(PAT[k]?PAT[k][1]:'');
+    return '<button class="cc '+v+'" data-coin="'+esc(k)+'" aria-pressed="'+(k===state.alt)+'">'+esc(k)+(tag?' <small>'+esc(tag)+'</small>':'')+'</button>';
   }).join(''):'<span class="fine">조건에 맞는 '+CFG.noun+'이 없어요.</span>';
+}
+function renderPatChips(){
+  var el=$('#pflt'); if(!el) return;
+  if(state.filter!=='pat'||!hasPats()){ el.hidden=true; el.innerHTML=''; return; }
+  var cnt={}, side={}, names=altNames();
+  names.forEach(function(k){ var seen={}; (PATS[k]||[]).forEach(function(x){ side[x[0]]=x[1]; if(!patOk(x)||seen[x[0]]) return; seen[x[0]]=1; cnt[x[0]]=(cnt[x[0]]||0)+1; }); });
+  if(state.pk&&!(state.pk in cnt)){ cnt[state.pk]=0; }
+  var keys=Object.keys(cnt).sort(function(a,b){ return (side[a]==='d')-(side[b]==='d')||cnt[b]-cnt[a]||(a<b?-1:1); });
+  var all=names.filter(function(k){ return (PATS[k]||[]).some(patOk); }).length;
+  var h='<button data-pk="" aria-pressed="'+(!state.pk)+'">모든 패턴 '+all+'</button>';
+  h+=keys.map(function(p){ var d=side[p]==='d'; return '<button data-pk="'+esc(p)+'" aria-pressed="'+(state.pk===p)+'"><span style="color:'+(d?'var(--dn)':'var(--up)')+'">'+(d?'▼':'▲')+'</span> '+esc(p)+' '+cnt[p]+'</button>'; }).join('');
+  h+='<span style="width:1px;background:var(--line-strong);margin:2px 4px"></span>';
+  h+=[['all','완성+근접'],['done','완성만'],['near','근접만']].map(function(s){ return '<button data-ps="'+s[0]+'" aria-pressed="'+(state.ps===s[0])+'">'+s[1]+'</button>'; }).join('');
+  el.innerHTML=h; el.hidden=false;
 }
 function selectAlt(name){
   state.alt=name;
