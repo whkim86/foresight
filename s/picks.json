@@ -55,47 +55,14 @@
   "today": true
  },
  {
-  "slug": "CONSTELLATION_ENERGY",
-  "sym": "CONSTELLATION_ENERGY",
-  "ko": "컨스텔레이션 에너지",
-  "market": "nasdaq",
-  "date": "2026-12-01",
-  "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
-  "rank": 1,
-  "today": true
- },
- {
-  "slug": "BITMINE",
-  "sym": "BITMINE",
-  "ko": "비트마인",
-  "market": "nasdaq",
-  "date": "2026-12-01",
-  "verdict": "상승",
-  "votes": "52개 모델 중 44개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "CIRCLE",
-  "sym": "CIRCLE",
-  "ko": "서클",
-  "market": "nasdaq",
-  "date": "2026-12-01",
-  "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
   "slug": "MICROSOFT",
   "sym": "MICROSOFT",
   "ko": "마이크로소프트",
   "market": "nasdaq",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "verdict": "상승",
-  "votes": "52개 모델 중 33개가 상승",
-  "rank": 4,
+  "votes": "52개 모델 중 41개가 상승",
+  "rank": 1,
   "today": true
  },
  {
@@ -103,9 +70,42 @@
   "sym": "INTUIT",
   "ko": "인튜이트",
   "market": "nasdaq",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "verdict": "상승",
-  "votes": "52개 모델 중 25개가 상승",
+  "votes": "52개 모델 중 36개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "CONSTELLATION_ENERGY",
+  "sym": "CONSTELLATION_ENERGY",
+  "ko": "컨스텔레이션 에너지",
+  "market": "nasdaq",
+  "date": "2026-12-02",
+  "verdict": "상승",
+  "votes": "52개 모델 중 23개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "MONSTER_BEVERAGE",
+  "sym": "MONSTER_BEVERAGE",
+  "ko": "몬스터 베버리지",
+  "market": "nasdaq",
+  "date": "2026-12-02",
+  "verdict": "상승",
+  "votes": "52개 모델 중 22개가 상승",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "CIRCLE",
+  "sym": "CIRCLE",
+  "ko": "서클",
+  "market": "nasdaq",
+  "date": "2026-12-02",
+  "verdict": "상승",
+  "votes": "52개 모델 중 30개가 상승",
   "rank": 5,
   "today": true
  },
@@ -261,6 +261,17 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 17 · 하락 25",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "BITMINE",
+  "sym": "BITMINE",
+  "ko": "비트마인",
+  "market": "nasdaq",
+  "date": "2026-12-01",
+  "verdict": "상승",
+  "votes": "52개 모델 중 44개가 상승",
+  "rank": 2,
   "today": false
  },
  {
@@ -591,17 +602,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 31개가 상승",
   "rank": 1,
-  "today": false
- },
- {
-  "slug": "MONSTER_BEVERAGE",
-  "sym": "MONSTER_BEVERAGE",
-  "ko": "몬스터 베버리지",
-  "market": "nasdaq",
-  "date": "2026-11-25",
-  "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
-  "rank": 2,
   "today": false
  },
  {
