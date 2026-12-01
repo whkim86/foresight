@@ -4,9 +4,9 @@
   "sym": "WLFI",
   "ko": "월드리버티파이낸셜",
   "market": "upbit",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 47개가 상승",
+  "votes": "52개 모델 중 51개가 상승",
   "rank": 1,
   "today": true
  },
@@ -15,40 +15,40 @@
   "sym": "TRX",
   "ko": "트론",
   "market": "upbit",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 39개가 상승",
+  "votes": "52개 모델 중 45개가 상승",
   "rank": 2,
   "today": true
  },
  {
-  "slug": "MET2",
-  "sym": "MET2",
-  "ko": "메테오라",
+  "slug": "ZAMA",
+  "sym": "ZAMA",
+  "ko": "자마",
   "market": "upbit",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
+  "votes": "52개 모델 중 36개가 상승",
   "rank": 3,
   "today": true
  },
  {
-  "slug": "SYRUP",
-  "sym": "SYRUP",
-  "ko": "메이플파이낸스",
+  "slug": "1INCH",
+  "sym": "1INCH",
+  "ko": "1인치네트워크",
   "market": "upbit",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "TIA",
-  "sym": "TIA",
-  "ko": "셀레스티아",
+  "slug": "ATOM",
+  "sym": "ATOM",
+  "ko": "코스모스",
   "market": "upbit",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
@@ -264,6 +264,39 @@
   "today": false
  },
  {
+  "slug": "MET2",
+  "sym": "MET2",
+  "ko": "메테오라",
+  "market": "upbit",
+  "date": "2026-11-30",
+  "verdict": "상승",
+  "votes": "52개 모델 중 40개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "SYRUP",
+  "sym": "SYRUP",
+  "ko": "메이플파이낸스",
+  "market": "upbit",
+  "date": "2026-11-30",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "TIA",
+  "sym": "TIA",
+  "ko": "셀레스티아",
+  "market": "upbit",
+  "date": "2026-11-30",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 5,
+  "today": false
+ },
+ {
   "slug": "MICRON",
   "sym": "MICRON",
   "ko": "마이크론",
@@ -327,17 +360,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 44개가 상승",
   "rank": 4,
-  "today": false
- },
- {
-  "slug": "ZAMA",
-  "sym": "ZAMA",
-  "ko": "자마",
-  "market": "upbit",
-  "date": "2026-11-29",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 5,
   "today": false
  },
  {
@@ -481,17 +503,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 38개가 상승",
   "rank": 3,
-  "today": false
- },
- {
-  "slug": "1INCH",
-  "sym": "1INCH",
-  "ko": "1인치네트워크",
-  "market": "upbit",
-  "date": "2026-11-26",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 4,
   "today": false
  },
  {
