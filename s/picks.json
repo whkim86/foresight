@@ -213,11 +213,11 @@
   "sym": "000660",
   "ko": "SK하이닉스",
   "market": "kospi",
-  "date": "2026-11-27",
+  "date": "2026-12-02",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 23 · 하락 24",
+  "votes": "52개 모델 중 상승 16 · 하락 20",
   "rank": null,
-  "today": false
+  "today": true
  },
  {
   "slug": "삼성전자",
@@ -239,7 +239,7 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 17 · 하락 21",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "SP500",
