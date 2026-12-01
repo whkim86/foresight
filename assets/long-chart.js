@@ -313,8 +313,10 @@
       const area = (c) => chart.addSeries(LW.AreaSeries, { priceFormat: PF, topColor: c, bottomColor: c, lineColor: "rgba(0,0,0,0)", lineWidth: 1, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false });
       area(css("--lc-band")).setData(band.map((p) => ({ time: p.time, value: p.q3 })));
       area(css("--fc-bg")).setData(band.map((p) => ({ time: p.time, value: p.q1 })));
-      S.med = line(ink, { lineWidth: 2.5, lineStyle: LW.LineStyle.Dashed, crosshairMarkerVisible: true, lastValueVisible: true, title: "예측" });
+      // 2026-12-02 사용자 요청: 오른쪽 축 '예측' 태그는 D+6(마지막 점)이 아니라 D+1 중앙값을 보여 줌
+      S.med = line(ink, { lineWidth: 2.5, lineStyle: LW.LineStyle.Dashed, crosshairMarkerVisible: true, lastValueVisible: false });
       S.med.setData(pts.map((p) => ({ time: p.time, value: p.med })));
+      S.med.createPriceLine({ price: fc[0].med, color: ink, lineVisible: false, axisLabelVisible: true, title: "예측 D+1" });
     }
     if (D.after.length) {  // 지난 예측: 그 뒤 실제 종가
       const lb = D.bars[D.bars.length - 1];
