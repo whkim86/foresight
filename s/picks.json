@@ -59,10 +59,21 @@
   "sym": "MICROSOFT",
   "ko": "마이크로소프트",
   "market": "nasdaq",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "verdict": "상승",
-  "votes": "52개 모델 중 41개가 상승",
+  "votes": "52개 모델 중 32개가 상승",
   "rank": 1,
+  "today": true
+ },
+ {
+  "slug": "VIX",
+  "sym": "VIX",
+  "ko": "",
+  "market": "nasdaq",
+  "date": "2026-12-03",
+  "verdict": "상승",
+  "votes": "52개 모델 중 42개가 상승",
+  "rank": 2,
   "today": true
  },
  {
@@ -70,32 +81,10 @@
   "sym": "INTUIT",
   "ko": "인튜이트",
   "market": "nasdaq",
-  "date": "2026-12-02",
-  "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "CONSTELLATION_ENERGY",
-  "sym": "CONSTELLATION_ENERGY",
-  "ko": "컨스텔레이션 에너지",
-  "market": "nasdaq",
-  "date": "2026-12-02",
-  "verdict": "상승",
-  "votes": "52개 모델 중 23개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "MONSTER_BEVERAGE",
-  "sym": "MONSTER_BEVERAGE",
-  "ko": "몬스터 베버리지",
-  "market": "nasdaq",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "verdict": "상승",
   "votes": "52개 모델 중 22개가 상승",
-  "rank": 4,
+  "rank": 3,
   "today": true
  },
  {
@@ -103,9 +92,20 @@
   "sym": "CIRCLE",
   "ko": "서클",
   "market": "nasdaq",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "verdict": "상승",
-  "votes": "52개 모델 중 30개가 상승",
+  "votes": "52개 모델 중 29개가 상승",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "JPY_KRW",
+  "sym": "JPY_KRW",
+  "ko": "엔/원 환율",
+  "market": "nasdaq",
+  "date": "2026-12-03",
+  "verdict": "상승",
+  "votes": "52개 모델 중 24개가 상승",
   "rank": 5,
   "today": true
  },
@@ -262,6 +262,28 @@
   "votes": "52개 모델 중 상승 14 · 하락 28",
   "rank": null,
   "today": true
+ },
+ {
+  "slug": "CONSTELLATION_ENERGY",
+  "sym": "CONSTELLATION_ENERGY",
+  "ko": "컨스텔레이션 에너지",
+  "market": "nasdaq",
+  "date": "2026-12-02",
+  "verdict": "상승",
+  "votes": "52개 모델 중 23개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "MONSTER_BEVERAGE",
+  "sym": "MONSTER_BEVERAGE",
+  "ko": "몬스터 베버리지",
+  "market": "nasdaq",
+  "date": "2026-12-02",
+  "verdict": "상승",
+  "votes": "52개 모델 중 22개가 상승",
+  "rank": 4,
+  "today": false
  },
  {
   "slug": "두산밥캣",
@@ -525,17 +547,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 35개가 상승",
   "rank": 3,
-  "today": false
- },
- {
-  "slug": "JPY_KRW",
-  "sym": "JPY_KRW",
-  "ko": "엔/원 환율",
-  "market": "nasdaq",
-  "date": "2026-11-27",
-  "verdict": "상승",
-  "votes": "52개 모델 중 2개가 상승",
-  "rank": 1,
   "today": false
  },
  {
