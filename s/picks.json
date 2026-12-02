@@ -195,7 +195,7 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 29 · 하락 13",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "NVIDIA",
@@ -206,7 +206,7 @@
   "verdict": "상승",
   "votes": "52개 모델 중 상승 33 · 하락 14",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "SK하이닉스",
@@ -224,9 +224,9 @@
   "sym": "005930",
   "ko": "삼성전자",
   "market": "kospi",
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 18 · 하락 23",
+  "votes": "52개 모델 중 상승 14 · 하락 26",
   "rank": null,
   "today": true
  },
