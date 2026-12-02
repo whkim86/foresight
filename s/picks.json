@@ -235,11 +235,11 @@
   "sym": "ETH",
   "ko": "이더리움",
   "market": "upbit",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 17 · 하락 21",
+  "votes": "52개 모델 중 상승 26 · 하락 19",
   "rank": null,
-  "today": false
+  "today": true
  },
  {
   "slug": "SP500",
