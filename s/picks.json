@@ -59,21 +59,10 @@
   "sym": "MICROSOFT",
   "ko": "마이크로소프트",
   "market": "nasdaq",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
+  "votes": "52개 모델 중 39개가 상승",
   "rank": 1,
-  "today": true
- },
- {
-  "slug": "VIX",
-  "sym": "VIX",
-  "ko": "",
-  "market": "nasdaq",
-  "date": "2026-12-03",
-  "verdict": "상승",
-  "votes": "52개 모델 중 42개가 상승",
-  "rank": 2,
   "today": true
  },
  {
@@ -81,9 +70,20 @@
   "sym": "INTUIT",
   "ko": "인튜이트",
   "market": "nasdaq",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "verdict": "상승",
-  "votes": "52개 모델 중 22개가 상승",
+  "votes": "52개 모델 중 32개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "COINBASE",
+  "sym": "COINBASE",
+  "ko": "코인베이스",
+  "market": "nasdaq",
+  "date": "2026-12-04",
+  "verdict": "상승",
+  "votes": "52개 모델 중 39개가 상승",
   "rank": 3,
   "today": true
  },
@@ -92,20 +92,20 @@
   "sym": "CIRCLE",
   "ko": "서클",
   "market": "nasdaq",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "verdict": "상승",
-  "votes": "52개 모델 중 29개가 상승",
+  "votes": "52개 모델 중 38개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "JPY_KRW",
-  "sym": "JPY_KRW",
-  "ko": "엔/원 환율",
+  "slug": "ADOBE",
+  "sym": "ADOBE",
+  "ko": "어도비",
   "market": "nasdaq",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "verdict": "상승",
-  "votes": "52개 모델 중 24개가 상승",
+  "votes": "52개 모델 중 36개가 상승",
   "rank": 5,
   "today": true
  },
@@ -262,6 +262,28 @@
   "votes": "52개 모델 중 상승 14 · 하락 28",
   "rank": null,
   "today": true
+ },
+ {
+  "slug": "VIX",
+  "sym": "VIX",
+  "ko": "",
+  "market": "nasdaq",
+  "date": "2026-12-03",
+  "verdict": "상승",
+  "votes": "52개 모델 중 42개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "JPY_KRW",
+  "sym": "JPY_KRW",
+  "ko": "엔/원 환율",
+  "market": "nasdaq",
+  "date": "2026-12-03",
+  "verdict": "상승",
+  "votes": "52개 모델 중 24개가 상승",
+  "rank": 5,
+  "today": false
  },
  {
   "slug": "AWE",
