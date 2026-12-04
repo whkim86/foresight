@@ -1,46 +1,13 @@
 [
  {
-  "slug": "TRX",
-  "sym": "TRX",
-  "ko": "트론",
+  "slug": "POL",
+  "sym": "POL",
+  "ko": "폴리곤에코시스템토큰",
   "market": "upbit",
-  "date": "2026-12-03",
-  "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
-  "rank": 1,
-  "today": true
- },
- {
-  "slug": "AWE",
-  "sym": "AWE",
-  "ko": "에이더블유이",
-  "market": "upbit",
-  "date": "2026-12-03",
-  "verdict": "상승",
-  "votes": "52개 모델 중 37개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "XLM",
-  "sym": "XLM",
-  "ko": "스텔라루멘",
-  "market": "upbit",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "JTO",
-  "sym": "JTO",
-  "ko": "지토",
-  "market": "upbit",
-  "date": "2026-12-03",
-  "verdict": "상승",
-  "votes": "52개 모델 중 37개가 상승",
-  "rank": 4,
+  "rank": 1,
   "today": true
  },
  {
@@ -48,9 +15,42 @@
   "sym": "CRO",
   "ko": "크로노스",
   "market": "upbit",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
+  "verdict": "상승",
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "TRX",
+  "sym": "TRX",
+  "ko": "트론",
+  "market": "upbit",
+  "date": "2026-12-04",
+  "verdict": "상승",
+  "votes": "52개 모델 중 40개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "XLM",
+  "sym": "XLM",
+  "ko": "스텔라루멘",
+  "market": "upbit",
+  "date": "2026-12-04",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "STRAX",
+  "sym": "STRAX",
+  "ko": "저트라",
+  "market": "upbit",
+  "date": "2026-12-04",
+  "verdict": "상승",
+  "votes": "52개 모델 중 38개가 상승",
   "rank": 5,
   "today": true
  },
@@ -262,6 +262,28 @@
   "votes": "52개 모델 중 상승 14 · 하락 28",
   "rank": null,
   "today": true
+ },
+ {
+  "slug": "AWE",
+  "sym": "AWE",
+  "ko": "에이더블유이",
+  "market": "upbit",
+  "date": "2026-12-03",
+  "verdict": "상승",
+  "votes": "52개 모델 중 37개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "JTO",
+  "sym": "JTO",
+  "ko": "지토",
+  "market": "upbit",
+  "date": "2026-12-03",
+  "verdict": "상승",
+  "votes": "52개 모델 중 37개가 상승",
+  "rank": 4,
+  "today": false
  },
  {
   "slug": "KODEX골드선물H",
@@ -921,17 +943,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 44개가 상승",
   "rank": 2,
-  "today": false
- },
- {
-  "slug": "STRAX",
-  "sym": "STRAX",
-  "ko": "저트라",
-  "market": "upbit",
-  "date": "2026-11-20",
-  "verdict": "상승",
-  "votes": "52개 모델 중 44개가 상승",
-  "rank": 4,
   "today": false
  },
  {
