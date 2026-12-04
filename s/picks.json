@@ -114,10 +114,21 @@
   "sym": "한국타이어앤테크놀로지",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 1,
+  "today": true
+ },
+ {
+  "slug": "TIGER미국테크TOP10",
+  "sym": "TIGER미국테크TOP10",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-05",
+  "verdict": "상승",
+  "votes": "52개 모델 중 32개가 상승",
+  "rank": 2,
   "today": true
  },
  {
@@ -125,40 +136,29 @@
   "sym": "JB금융지주",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-04",
-  "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "KT&G",
-  "sym": "KT&G",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-12-04",
-  "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
+  "date": "2026-12-05",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 3,
   "today": true
  },
  {
-  "slug": "코웨이",
-  "sym": "코웨이",
+  "slug": "KODEX2차전지산업",
+  "sym": "KODEX2차전지산업",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-04",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
+  "date": "2026-12-05",
+  "verdict": "상승",
+  "votes": "52개 모델 중 32개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "LG유플러스",
-  "sym": "LG유플러스",
+  "slug": "KODEX미국달러선물",
+  "sym": "KODEX미국달러선물",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
@@ -169,9 +169,9 @@
   "sym": "KOSPI",
   "ko": "코스피",
   "market": "index",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "verdict": "상승",
-  "votes": "52개 모델 중 상승 5 · 하락 16",
+  "votes": "52개 모델 중 상승 19 · 하락 18",
   "rank": null,
   "today": true
  },
@@ -180,9 +180,9 @@
   "sym": "KOSDAQ",
   "ko": "코스닥",
   "market": "index",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "verdict": "상승",
-  "votes": "52개 모델 중 상승 10 · 하락 29",
+  "votes": "52개 모델 중 상승 15 · 하락 29",
   "rank": null,
   "today": true
  },
@@ -262,6 +262,39 @@
   "votes": "52개 모델 중 상승 9 · 하락 32",
   "rank": null,
   "today": true
+ },
+ {
+  "slug": "KT&G",
+  "sym": "KT&G",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-04",
+  "verdict": "상승",
+  "votes": "52개 모델 중 40개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "코웨이",
+  "sym": "코웨이",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-04",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "LG유플러스",
+  "sym": "LG유플러스",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-04",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 5,
+  "today": false
  },
  {
   "slug": "VIX",
@@ -682,17 +715,6 @@
   "today": false
  },
  {
-  "slug": "TIGER미국테크TOP10",
-  "sym": "TIGER미국테크TOP10",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-11-26",
-  "verdict": "상승",
-  "votes": "52개 모델 중 37개가 상승",
-  "rank": 4,
-  "today": false
- },
- {
   "slug": "KODEX200",
   "sym": "KODEX200",
   "ko": "",
@@ -844,17 +866,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 41개가 상승",
   "rank": 5,
-  "today": false
- },
- {
-  "slug": "KODEX2차전지산업",
-  "sym": "KODEX2차전지산업",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-11-24",
-  "verdict": "상승",
-  "votes": "52개 모델 중 48개가 상승",
-  "rank": 1,
   "today": false
  },
  {
