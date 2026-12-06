@@ -191,9 +191,9 @@
   "sym": "BTC",
   "ko": "비트코인",
   "market": "upbit",
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "verdict": "상승",
-  "votes": "52개 모델 중 상승 36 · 하락 12",
+  "votes": "52개 모델 중 상승 49 · 하락 0",
   "rank": null,
   "today": true
  },
@@ -261,7 +261,7 @@
   "verdict": "하락",
   "votes": "52개 모델 중 상승 9 · 하락 32",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "XLM",
