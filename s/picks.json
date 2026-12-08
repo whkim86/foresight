@@ -202,11 +202,11 @@
   "sym": "NVDA",
   "ko": "엔비디아",
   "market": "nasdaq",
-  "date": "2026-12-05",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 25 · 하락 17",
+  "date": "2026-12-08",
+  "verdict": "상승",
+  "votes": "52개 모델 중 상승 32 · 하락 18",
   "rank": null,
-  "today": false
+  "today": true
  },
  {
   "slug": "SK하이닉스",
