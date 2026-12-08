@@ -1,23 +1,23 @@
 [
  {
-  "slug": "AHT",
-  "sym": "AHT",
-  "ko": "아하토큰",
-  "market": "upbit",
-  "date": "2026-12-07",
-  "verdict": "상승",
-  "votes": "52개 모델 중 42개가 상승",
-  "rank": 1,
-  "today": true
- },
- {
   "slug": "TRX",
   "sym": "TRX",
   "ko": "트론",
   "market": "upbit",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "verdict": "상승",
-  "votes": "52개 모델 중 41개가 상승",
+  "votes": "52개 모델 중 40개가 상승",
+  "rank": 1,
+  "today": true
+ },
+ {
+  "slug": "ZRO",
+  "sym": "ZRO",
+  "ko": "레이어제로",
+  "market": "upbit",
+  "date": "2026-12-08",
+  "verdict": "상승",
+  "votes": "52개 모델 중 39개가 상승",
   "rank": 2,
   "today": true
  },
@@ -26,31 +26,31 @@
   "sym": "TOKAMAK",
   "ko": "토카막네트워크",
   "market": "upbit",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "verdict": "상승",
-  "votes": "52개 모델 중 42개가 상승",
+  "votes": "52개 모델 중 35개가 상승",
   "rank": 3,
   "today": true
  },
  {
-  "slug": "1INCH",
-  "sym": "1INCH",
-  "ko": "1인치네트워크",
+  "slug": "MVL",
+  "sym": "MVL",
+  "ko": "엠블",
   "market": "upbit",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
+  "votes": "52개 모델 중 38개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "STRAX",
-  "sym": "STRAX",
-  "ko": "저트라",
+  "slug": "ANKR",
+  "sym": "ANKR",
+  "ko": "앵커",
   "market": "upbit",
-  "date": "2026-12-07",
-  "verdict": "상승",
-  "votes": "52개 모델 중 42개가 상승",
+  "date": "2026-12-08",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
   "today": true
  },
@@ -261,6 +261,39 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 14 · 하락 21",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "AHT",
+  "sym": "AHT",
+  "ko": "아하토큰",
+  "market": "upbit",
+  "date": "2026-12-07",
+  "verdict": "상승",
+  "votes": "52개 모델 중 42개가 상승",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "1INCH",
+  "sym": "1INCH",
+  "ko": "1인치네트워크",
+  "market": "upbit",
+  "date": "2026-12-07",
+  "verdict": "상승",
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "STRAX",
+  "sym": "STRAX",
+  "ko": "저트라",
+  "market": "upbit",
+  "date": "2026-12-07",
+  "verdict": "상승",
+  "votes": "52개 모델 중 42개가 상승",
+  "rank": 5,
   "today": false
  },
  {
@@ -723,17 +756,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 32개가 상승",
   "rank": 2,
-  "today": false
- },
- {
-  "slug": "ZRO",
-  "sym": "ZRO",
-  "ko": "레이어제로",
-  "market": "upbit",
-  "date": "2026-11-28",
-  "verdict": "상승",
-  "votes": "52개 모델 중 33개가 상승",
-  "rank": 3,
   "today": false
  },
  {
