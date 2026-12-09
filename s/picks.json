@@ -1,68 +1,57 @@
 [
  {
-  "slug": "TRX",
-  "sym": "TRX",
-  "ko": "트론",
-  "market": "upbit",
-  "date": "2026-12-08",
-  "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
-  "rank": 1,
-  "today": true
- },
- {
   "slug": "ZRO",
   "sym": "ZRO",
   "ko": "레이어제로",
   "market": "upbit",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "verdict": "상승",
-  "votes": "52개 모델 중 39개가 상승",
+  "votes": "52개 모델 중 47개가 상승",
+  "rank": 1,
+  "today": true
+ },
+ {
+  "slug": "TRX",
+  "sym": "TRX",
+  "ko": "트론",
+  "market": "upbit",
+  "date": "2026-12-09",
+  "verdict": "상승",
+  "votes": "52개 모델 중 44개가 상승",
   "rank": 2,
   "today": true
  },
  {
-  "slug": "TOKAMAK",
-  "sym": "TOKAMAK",
-  "ko": "토카막네트워크",
+  "slug": "ONT",
+  "sym": "ONT",
+  "ko": "온톨로지",
   "market": "upbit",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
+  "votes": "52개 모델 중 47개가 상승",
   "rank": 3,
   "today": true
  },
  {
-  "slug": "MVL",
-  "sym": "MVL",
-  "ko": "엠블",
+  "slug": "SAND",
+  "sym": "SAND",
+  "ko": "샌드박스",
   "market": "upbit",
-  "date": "2026-12-08",
-  "verdict": "상승",
-  "votes": "52개 모델 중 38개가 상승",
+  "date": "2026-12-09",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "ANKR",
-  "sym": "ANKR",
-  "ko": "앵커",
+  "slug": "FF",
+  "sym": "FF",
+  "ko": "팔콘파이낸스",
   "market": "upbit",
-  "date": "2026-12-08",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 5,
-  "today": true
- },
- {
-  "slug": "MICROSOFT",
-  "sym": "MICROSOFT",
-  "ko": "마이크로소프트",
-  "market": "nasdaq",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 1,
+  "votes": "52개 모델 중 41개가 상승",
+  "rank": 5,
   "today": true
  },
  {
@@ -70,9 +59,20 @@
   "sym": "USD_KRW",
   "ko": "원/달러 환율",
   "market": "nasdaq",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "verdict": "상승",
-  "votes": "52개 모델 중 28개가 상승",
+  "votes": "52개 모델 중 18개가 상승",
+  "rank": 1,
+  "today": true
+ },
+ {
+  "slug": "EQUINIX",
+  "sym": "EQUINIX",
+  "ko": "에퀴닉스",
+  "market": "nasdaq",
+  "date": "2026-12-09",
+  "verdict": "상승",
+  "votes": "52개 모델 중 30개가 상승",
   "rank": 2,
   "today": true
  },
@@ -81,21 +81,10 @@
   "sym": "BITCOIN_ETF_FIDELITY",
   "ko": "비트코인 현물 피델리티",
   "market": "nasdaq",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
+  "votes": "52개 모델 중 28개가 상승",
   "rank": 3,
-  "today": true
- },
- {
-  "slug": "BITCOIN_ETF_ISHARES",
-  "sym": "BITCOIN_ETF_ISHARES",
-  "ko": "비트코인 현물 아이셰어즈",
-  "market": "nasdaq",
-  "date": "2026-12-08",
-  "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
-  "rank": 4,
   "today": true
  },
  {
@@ -103,9 +92,20 @@
   "sym": "INTUIT",
   "ko": "인튜이트",
   "market": "nasdaq",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
+  "votes": "52개 모델 중 33개가 상승",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "BITCOIN_ETF_ISHARES",
+  "sym": "BITCOIN_ETF_ISHARES",
+  "ko": "비트코인 현물 아이셰어즈",
+  "market": "nasdaq",
+  "date": "2026-12-09",
+  "verdict": "상승",
+  "votes": "52개 모델 중 28개가 상승",
   "rank": 5,
   "today": true
  },
@@ -191,9 +191,9 @@
   "sym": "BTC",
   "ko": "비트코인",
   "market": "upbit",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "verdict": "상승",
-  "votes": "52개 모델 중 상승 43 · 하락 7",
+  "votes": "52개 모델 중 상승 42 · 하락 10",
   "rank": null,
   "today": true
  },
@@ -239,7 +239,7 @@
   "verdict": "상승",
   "votes": "52개 모델 중 상승 32 · 하락 18",
   "rank": null,
-  "today": true
+  "today": false
  },
  {
   "slug": "SP500",
@@ -261,6 +261,50 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 14 · 하락 21",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "TOKAMAK",
+  "sym": "TOKAMAK",
+  "ko": "토카막네트워크",
+  "market": "upbit",
+  "date": "2026-12-08",
+  "verdict": "상승",
+  "votes": "52개 모델 중 35개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "MVL",
+  "sym": "MVL",
+  "ko": "엠블",
+  "market": "upbit",
+  "date": "2026-12-08",
+  "verdict": "상승",
+  "votes": "52개 모델 중 38개가 상승",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "ANKR",
+  "sym": "ANKR",
+  "ko": "앵커",
+  "market": "upbit",
+  "date": "2026-12-08",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 5,
+  "today": false
+ },
+ {
+  "slug": "MICROSOFT",
+  "sym": "MICROSOFT",
+  "ko": "마이크로소프트",
+  "market": "nasdaq",
+  "date": "2026-12-08",
+  "verdict": "상승",
+  "votes": "52개 모델 중 36개가 상승",
+  "rank": 1,
   "today": false
  },
  {
@@ -1031,17 +1075,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 43개가 상승",
   "rank": 5,
-  "today": false
- },
- {
-  "slug": "SAND",
-  "sym": "SAND",
-  "ko": "샌드박스",
-  "market": "upbit",
-  "date": "2026-11-23",
-  "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
-  "rank": 2,
   "today": false
  },
  {
