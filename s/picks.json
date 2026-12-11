@@ -1,34 +1,34 @@
 [
  {
-  "slug": "MNT",
-  "sym": "MNT",
-  "ko": "맨틀",
+  "slug": "CBK",
+  "sym": "CBK",
+  "ko": "코박토큰",
   "market": "upbit",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
+  "votes": "52개 모델 중 48개가 상승",
   "rank": 1,
   "today": true
  },
  {
-  "slug": "IMX",
-  "sym": "IMX",
-  "ko": "이뮤터블엑스",
+  "slug": "TOKAMAK",
+  "sym": "TOKAMAK",
+  "ko": "토카막네트워크",
   "market": "upbit",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 2,
   "today": true
  },
  {
-  "slug": "ETC",
-  "sym": "ETC",
-  "ko": "이더리움클래식",
+  "slug": "ZRO",
+  "sym": "ZRO",
+  "ko": "레이어제로",
   "market": "upbit",
-  "date": "2026-12-10",
-  "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
+  "date": "2026-12-11",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 3,
   "today": true
  },
@@ -37,43 +37,65 @@
   "sym": "SAND",
   "ko": "샌드박스",
   "market": "upbit",
-  "date": "2026-12-10",
-  "verdict": "상승",
-  "votes": "52개 모델 중 38개가 상승",
+  "date": "2026-12-11",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "TOKAMAK",
-  "sym": "TOKAMAK",
-  "ko": "토카막네트워크",
+  "slug": "META",
+  "sym": "META",
+  "ko": "메타디움",
   "market": "upbit",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
+  "votes": "52개 모델 중 45개가 상승",
   "rank": 5,
   "today": true
  },
  {
-  "slug": "USD_KRW",
-  "sym": "USD_KRW",
-  "ko": "원/달러 환율",
+  "slug": "ADOBE",
+  "sym": "ADOBE",
+  "ko": "어도비",
   "market": "nasdaq",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "verdict": "상승",
-  "votes": "52개 모델 중 18개가 상승",
+  "votes": "52개 모델 중 39개가 상승",
   "rank": 1,
   "today": true
  },
  {
-  "slug": "EQUINIX",
-  "sym": "EQUINIX",
-  "ko": "에퀴닉스",
+  "slug": "PEPSICO",
+  "sym": "PEPSICO",
+  "ko": "펩시코",
   "market": "nasdaq",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "verdict": "상승",
-  "votes": "52개 모델 중 30개가 상승",
+  "votes": "52개 모델 중 38개가 상승",
   "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "MICROSOFT",
+  "sym": "MICROSOFT",
+  "ko": "마이크로소프트",
+  "market": "nasdaq",
+  "date": "2026-12-11",
+  "verdict": "상승",
+  "votes": "52개 모델 중 32개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "NVIDIA",
+  "sym": "NVIDIA",
+  "ko": "엔비디아",
+  "market": "nasdaq",
+  "date": "2026-12-11",
+  "verdict": "상승",
+  "votes": "52개 모델 중 35개가 상승",
+  "rank": 4,
   "today": true
  },
  {
@@ -81,31 +103,9 @@
   "sym": "BITCOIN_ETF_FIDELITY",
   "ko": "비트코인 현물 피델리티",
   "market": "nasdaq",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "verdict": "상승",
-  "votes": "52개 모델 중 28개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "INTUIT",
-  "sym": "INTUIT",
-  "ko": "인튜이트",
-  "market": "nasdaq",
-  "date": "2026-12-09",
-  "verdict": "상승",
-  "votes": "52개 모델 중 33개가 상승",
-  "rank": 4,
-  "today": true
- },
- {
-  "slug": "BITCOIN_ETF_ISHARES",
-  "sym": "BITCOIN_ETF_ISHARES",
-  "ko": "비트코인 현물 아이셰어즈",
-  "market": "nasdaq",
-  "date": "2026-12-09",
-  "verdict": "상승",
-  "votes": "52개 모델 중 28개가 상승",
+  "votes": "52개 모델 중 29개가 상승",
   "rank": 5,
   "today": true
  },
@@ -198,17 +198,6 @@
   "today": true
  },
  {
-  "slug": "NVIDIA",
-  "sym": "NVDA",
-  "ko": "엔비디아",
-  "market": "nasdaq",
-  "date": "2026-12-08",
-  "verdict": "상승",
-  "votes": "52개 모델 중 상승 32 · 하락 18",
-  "rank": null,
-  "today": false
- },
- {
   "slug": "SK하이닉스",
   "sym": "000660",
   "ko": "SK하이닉스",
@@ -264,6 +253,83 @@
   "today": true
  },
  {
+  "slug": "MNT",
+  "sym": "MNT",
+  "ko": "맨틀",
+  "market": "upbit",
+  "date": "2026-12-10",
+  "verdict": "상승",
+  "votes": "52개 모델 중 36개가 상승",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "IMX",
+  "sym": "IMX",
+  "ko": "이뮤터블엑스",
+  "market": "upbit",
+  "date": "2026-12-10",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "ETC",
+  "sym": "ETC",
+  "ko": "이더리움클래식",
+  "market": "upbit",
+  "date": "2026-12-10",
+  "verdict": "상승",
+  "votes": "52개 모델 중 32개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "USD_KRW",
+  "sym": "USD_KRW",
+  "ko": "원/달러 환율",
+  "market": "nasdaq",
+  "date": "2026-12-09",
+  "verdict": "상승",
+  "votes": "52개 모델 중 18개가 상승",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "EQUINIX",
+  "sym": "EQUINIX",
+  "ko": "에퀴닉스",
+  "market": "nasdaq",
+  "date": "2026-12-09",
+  "verdict": "상승",
+  "votes": "52개 모델 중 30개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "INTUIT",
+  "sym": "INTUIT",
+  "ko": "인튜이트",
+  "market": "nasdaq",
+  "date": "2026-12-09",
+  "verdict": "상승",
+  "votes": "52개 모델 중 33개가 상승",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "BITCOIN_ETF_ISHARES",
+  "sym": "BITCOIN_ETF_ISHARES",
+  "ko": "비트코인 현물 아이셰어즈",
+  "market": "nasdaq",
+  "date": "2026-12-09",
+  "verdict": "상승",
+  "votes": "52개 모델 중 28개가 상승",
+  "rank": 5,
+  "today": false
+ },
+ {
   "slug": "KODEX미국나스닥100TR",
   "sym": "KODEX미국나스닥100TR",
   "ko": "",
@@ -283,17 +349,6 @@
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
-  "today": false
- },
- {
-  "slug": "ZRO",
-  "sym": "ZRO",
-  "ko": "레이어제로",
-  "market": "upbit",
-  "date": "2026-12-09",
-  "verdict": "상승",
-  "votes": "52개 모델 중 47개가 상승",
-  "rank": 1,
   "today": false
  },
  {
@@ -360,17 +415,6 @@
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
-  "today": false
- },
- {
-  "slug": "MICROSOFT",
-  "sym": "MICROSOFT",
-  "ko": "마이크로소프트",
-  "market": "nasdaq",
-  "date": "2026-12-08",
-  "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 1,
   "today": false
  },
  {
@@ -558,17 +602,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 38개가 상승",
   "rank": 4,
-  "today": false
- },
- {
-  "slug": "ADOBE",
-  "sym": "ADOBE",
-  "ko": "어도비",
-  "market": "nasdaq",
-  "date": "2026-12-04",
-  "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 5,
   "today": false
  },
  {
