@@ -59,20 +59,20 @@
   "sym": "ADOBE",
   "ko": "어도비",
   "market": "nasdaq",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "verdict": "상승",
-  "votes": "52개 모델 중 39개가 상승",
+  "votes": "52개 모델 중 33개가 상승",
   "rank": 1,
   "today": true
  },
  {
-  "slug": "PEPSICO",
-  "sym": "PEPSICO",
-  "ko": "펩시코",
+  "slug": "BITMINE",
+  "sym": "BITMINE",
+  "ko": "비트마인",
   "market": "nasdaq",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "verdict": "상승",
-  "votes": "52개 모델 중 38개가 상승",
+  "votes": "52개 모델 중 35개가 상승",
   "rank": 2,
   "today": true
  },
@@ -81,9 +81,9 @@
   "sym": "MICROSOFT",
   "ko": "마이크로소프트",
   "market": "nasdaq",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
+  "votes": "52개 모델 중 33개가 상승",
   "rank": 3,
   "today": true
  },
@@ -92,20 +92,20 @@
   "sym": "NVIDIA",
   "ko": "엔비디아",
   "market": "nasdaq",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
+  "votes": "52개 모델 중 25개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "BITCOIN_ETF_FIDELITY",
-  "sym": "BITCOIN_ETF_FIDELITY",
-  "ko": "비트코인 현물 피델리티",
+  "slug": "PEPSICO",
+  "sym": "PEPSICO",
+  "ko": "펩시코",
   "market": "nasdaq",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "verdict": "상승",
-  "votes": "52개 모델 중 29개가 상승",
+  "votes": "52개 모델 중 47개가 상승",
   "rank": 5,
   "today": true
  },
@@ -250,6 +250,17 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "BITCOIN_ETF_FIDELITY",
+  "sym": "BITCOIN_ETF_FIDELITY",
+  "ko": "비트코인 현물 피델리티",
+  "market": "nasdaq",
+  "date": "2026-12-11",
+  "verdict": "상승",
+  "votes": "52개 모델 중 29개가 상승",
+  "rank": 5,
   "today": false
  },
  {
@@ -778,17 +789,6 @@
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
-  "today": false
- },
- {
-  "slug": "BITMINE",
-  "sym": "BITMINE",
-  "ko": "비트마인",
-  "market": "nasdaq",
-  "date": "2026-12-01",
-  "verdict": "상승",
-  "votes": "52개 모델 중 44개가 상승",
-  "rank": 2,
   "today": false
  },
  {
