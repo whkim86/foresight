@@ -1,56 +1,56 @@
 [
  {
-  "slug": "CBK",
-  "sym": "CBK",
-  "ko": "코박토큰",
+  "slug": "ZAMA",
+  "sym": "ZAMA",
+  "ko": "자마",
   "market": "upbit",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "verdict": "상승",
-  "votes": "52개 모델 중 48개가 상승",
+  "votes": "52개 모델 중 36개가 상승",
   "rank": 1,
   "today": true
  },
  {
-  "slug": "TOKAMAK",
-  "sym": "TOKAMAK",
-  "ko": "토카막네트워크",
+  "slug": "NEAR",
+  "sym": "NEAR",
+  "ko": "니어프로토콜",
   "market": "upbit",
-  "date": "2026-12-11",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
+  "date": "2026-12-12",
+  "verdict": "상승",
+  "votes": "52개 모델 중 34개가 상승",
   "rank": 2,
   "today": true
  },
  {
-  "slug": "ZRO",
-  "sym": "ZRO",
-  "ko": "레이어제로",
+  "slug": "COMP",
+  "sym": "COMP",
+  "ko": "컴파운드",
   "market": "upbit",
-  "date": "2026-12-11",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
+  "date": "2026-12-12",
+  "verdict": "상승",
+  "votes": "52개 모델 중 35개가 상승",
   "rank": 3,
   "today": true
  },
  {
-  "slug": "SAND",
-  "sym": "SAND",
-  "ko": "샌드박스",
+  "slug": "QKC",
+  "sym": "QKC",
+  "ko": "쿼크체인",
   "market": "upbit",
-  "date": "2026-12-11",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
+  "date": "2026-12-12",
+  "verdict": "상승",
+  "votes": "52개 모델 중 42개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "META",
-  "sym": "META",
-  "ko": "메타디움",
+  "slug": "UNI",
+  "sym": "UNI",
+  "ko": "유니스왑",
   "market": "upbit",
-  "date": "2026-12-11",
-  "verdict": "상승",
-  "votes": "52개 모델 중 45개가 상승",
+  "date": "2026-12-12",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
   "today": true
  },
@@ -250,6 +250,61 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "CBK",
+  "sym": "CBK",
+  "ko": "코박토큰",
+  "market": "upbit",
+  "date": "2026-12-11",
+  "verdict": "상승",
+  "votes": "52개 모델 중 48개가 상승",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "TOKAMAK",
+  "sym": "TOKAMAK",
+  "ko": "토카막네트워크",
+  "market": "upbit",
+  "date": "2026-12-11",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "ZRO",
+  "sym": "ZRO",
+  "ko": "레이어제로",
+  "market": "upbit",
+  "date": "2026-12-11",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "SAND",
+  "sym": "SAND",
+  "ko": "샌드박스",
+  "market": "upbit",
+  "date": "2026-12-11",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "META",
+  "sym": "META",
+  "ko": "메타디움",
+  "market": "upbit",
+  "date": "2026-12-11",
+  "verdict": "상승",
+  "votes": "52개 모델 중 45개가 상승",
+  "rank": 5,
   "today": false
  },
  {
@@ -770,17 +825,6 @@
   "today": false
  },
  {
-  "slug": "ZAMA",
-  "sym": "ZAMA",
-  "ko": "자마",
-  "market": "upbit",
-  "date": "2026-12-01",
-  "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 3,
-  "today": false
- },
- {
   "slug": "ATOM",
   "sym": "ATOM",
   "ko": "코스모스",
@@ -921,17 +965,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 32개가 상승",
   "rank": 2,
-  "today": false
- },
- {
-  "slug": "UNI",
-  "sym": "UNI",
-  "ko": "유니스왑",
-  "market": "upbit",
-  "date": "2026-11-28",
-  "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
-  "rank": 5,
   "today": false
  },
  {
@@ -1383,17 +1416,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 36개가 상승",
   "rank": 4,
-  "today": false
- },
- {
-  "slug": "NEAR",
-  "sym": "NEAR",
-  "ko": "니어프로토콜",
-  "market": "upbit",
-  "date": "2026-11-17",
-  "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
-  "rank": 5,
   "today": false
  },
  {
