@@ -59,43 +59,10 @@
   "sym": "MICROSOFT",
   "ko": "마이크로소프트",
   "market": "nasdaq",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
+  "votes": "52개 모델 중 38개가 상승",
   "rank": 1,
-  "today": true
- },
- {
-  "slug": "T_MOBILE",
-  "sym": "T_MOBILE",
-  "ko": "티모바일",
-  "market": "nasdaq",
-  "date": "2026-12-15",
-  "verdict": "상승",
-  "votes": "52개 모델 중 41개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "ADOBE",
-  "sym": "ADOBE",
-  "ko": "어도비",
-  "market": "nasdaq",
-  "date": "2026-12-15",
-  "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "BITMINE",
-  "sym": "BITMINE",
-  "ko": "비트마인",
-  "market": "nasdaq",
-  "date": "2026-12-15",
-  "verdict": "상승",
-  "votes": "52개 모델 중 37개가 상승",
-  "rank": 4,
   "today": true
  },
  {
@@ -103,9 +70,42 @@
   "sym": "NVIDIA",
   "ko": "엔비디아",
   "market": "nasdaq",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
+  "votes": "52개 모델 중 41개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "GILEAD",
+  "sym": "GILEAD",
+  "ko": "길리어드",
+  "market": "nasdaq",
+  "date": "2026-12-16",
+  "verdict": "상승",
+  "votes": "52개 모델 중 43개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "T_MOBILE",
+  "sym": "T_MOBILE",
+  "ko": "티모바일",
+  "market": "nasdaq",
+  "date": "2026-12-16",
+  "verdict": "상승",
+  "votes": "52개 모델 중 39개가 상승",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "COSTCO",
+  "sym": "COSTCO",
+  "ko": "코스트코",
+  "market": "nasdaq",
+  "date": "2026-12-16",
+  "verdict": "상승",
+  "votes": "52개 모델 중 45개가 상승",
   "rank": 5,
   "today": true
  },
@@ -250,6 +250,28 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "ADOBE",
+  "sym": "ADOBE",
+  "ko": "어도비",
+  "market": "nasdaq",
+  "date": "2026-12-15",
+  "verdict": "상승",
+  "votes": "52개 모델 중 35개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "BITMINE",
+  "sym": "BITMINE",
+  "ko": "비트마인",
+  "market": "nasdaq",
+  "date": "2026-12-15",
+  "verdict": "상승",
+  "votes": "52개 모델 중 37개가 상승",
+  "rank": 4,
   "today": false
  },
  {
