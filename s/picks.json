@@ -59,32 +59,10 @@
   "sym": "MICROSOFT",
   "ko": "마이크로소프트",
   "market": "nasdaq",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "verdict": "상승",
-  "votes": "52개 모델 중 38개가 상승",
+  "votes": "52개 모델 중 33개가 상승",
   "rank": 1,
-  "today": true
- },
- {
-  "slug": "NVIDIA",
-  "sym": "NVIDIA",
-  "ko": "엔비디아",
-  "market": "nasdaq",
-  "date": "2026-12-16",
-  "verdict": "상승",
-  "votes": "52개 모델 중 41개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "GILEAD",
-  "sym": "GILEAD",
-  "ko": "길리어드",
-  "market": "nasdaq",
-  "date": "2026-12-16",
-  "verdict": "상승",
-  "votes": "52개 모델 중 43개가 상승",
-  "rank": 3,
   "today": true
  },
  {
@@ -92,20 +70,42 @@
   "sym": "T_MOBILE",
   "ko": "티모바일",
   "market": "nasdaq",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "verdict": "상승",
-  "votes": "52개 모델 중 39개가 상승",
+  "votes": "52개 모델 중 42개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "RUSSELL2000",
+  "sym": "RUSSELL2000",
+  "ko": "러셀2000",
+  "market": "nasdaq",
+  "date": "2026-12-17",
+  "verdict": "상승",
+  "votes": "52개 모델 중 30개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "DOW",
+  "sym": "DOW",
+  "ko": "다우존스",
+  "market": "nasdaq",
+  "date": "2026-12-17",
+  "verdict": "상승",
+  "votes": "52개 모델 중 19개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "COSTCO",
-  "sym": "COSTCO",
-  "ko": "코스트코",
+  "slug": "NVIDIA",
+  "sym": "NVIDIA",
+  "ko": "엔비디아",
   "market": "nasdaq",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "verdict": "상승",
-  "votes": "52개 모델 중 45개가 상승",
+  "votes": "52개 모델 중 22개가 상승",
   "rank": 5,
   "today": true
  },
@@ -250,6 +250,28 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "GILEAD",
+  "sym": "GILEAD",
+  "ko": "길리어드",
+  "market": "nasdaq",
+  "date": "2026-12-16",
+  "verdict": "상승",
+  "votes": "52개 모델 중 43개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "COSTCO",
+  "sym": "COSTCO",
+  "ko": "코스트코",
+  "market": "nasdaq",
+  "date": "2026-12-16",
+  "verdict": "상승",
+  "votes": "52개 모델 중 45개가 상승",
+  "rank": 5,
   "today": false
  },
  {
@@ -1188,17 +1210,6 @@
   "today": false
  },
  {
-  "slug": "RUSSELL2000",
-  "sym": "RUSSELL2000",
-  "ko": "러셀2000",
-  "market": "nasdaq",
-  "date": "2026-11-25",
-  "verdict": "상승",
-  "votes": "52개 모델 중 31개가 상승",
-  "rank": 1,
-  "today": false
- },
- {
   "slug": "GALAXY_DIGITAL",
   "sym": "GALAXY_DIGITAL",
   "ko": "갤럭시 디지털",
@@ -1284,17 +1295,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 46개가 상승",
   "rank": 1,
-  "today": false
- },
- {
-  "slug": "DOW",
-  "sym": "DOW",
-  "ko": "다우존스",
-  "market": "nasdaq",
-  "date": "2026-11-21",
-  "verdict": "상승",
-  "votes": "52개 모델 중 46개가 상승",
-  "rank": 3,
   "today": false
  },
  {
