@@ -55,25 +55,14 @@
   "today": true
  },
  {
-  "slug": "T_MOBILE",
-  "sym": "T_MOBILE",
-  "ko": "티모바일",
-  "market": "nasdaq",
-  "date": "2026-12-18",
-  "verdict": "상승",
-  "votes": "52개 모델 중 37개가 상승",
-  "rank": 1,
-  "today": true
- },
- {
   "slug": "GILEAD",
   "sym": "GILEAD",
   "ko": "길리어드",
   "market": "nasdaq",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
-  "rank": 2,
+  "votes": "52개 모델 중 36개가 상승",
+  "rank": 1,
   "today": true
  },
  {
@@ -81,29 +70,40 @@
   "sym": "COSTCO",
   "ko": "코스트코",
   "market": "nasdaq",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
-  "votes": "52개 모델 중 43개가 상승",
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "DOW",
+  "sym": "DOW",
+  "ko": "다우존스",
+  "market": "nasdaq",
+  "date": "2026-12-19",
+  "verdict": "상승",
+  "votes": "52개 모델 중 39개가 상승",
   "rank": 3,
   "today": true
  },
  {
-  "slug": "CSX",
-  "sym": "CSX",
-  "ko": "",
+  "slug": "SANDISK",
+  "sym": "SANDISK",
+  "ko": "샌디스크",
   "market": "nasdaq",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
+  "votes": "52개 모델 중 17개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "MICROSOFT",
-  "sym": "MICROSOFT",
-  "ko": "마이크로소프트",
+  "slug": "LINDE",
+  "sym": "LINDE",
+  "ko": "린데",
   "market": "nasdaq",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
   "votes": "52개 모델 중 28개가 상승",
   "rank": 5,
@@ -264,6 +264,39 @@
   "today": false
  },
  {
+  "slug": "T_MOBILE",
+  "sym": "T_MOBILE",
+  "ko": "티모바일",
+  "market": "nasdaq",
+  "date": "2026-12-18",
+  "verdict": "상승",
+  "votes": "52개 모델 중 37개가 상승",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "CSX",
+  "sym": "CSX",
+  "ko": "",
+  "market": "nasdaq",
+  "date": "2026-12-18",
+  "verdict": "상승",
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "MICROSOFT",
+  "sym": "MICROSOFT",
+  "ko": "마이크로소프트",
+  "market": "nasdaq",
+  "date": "2026-12-18",
+  "verdict": "상승",
+  "votes": "52개 모델 중 28개가 상승",
+  "rank": 5,
+  "today": false
+ },
+ {
   "slug": "우리금융지주",
   "sym": "우리금융지주",
   "ko": "",
@@ -316,17 +349,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 30개가 상승",
   "rank": 3,
-  "today": false
- },
- {
-  "slug": "DOW",
-  "sym": "DOW",
-  "ko": "다우존스",
-  "market": "nasdaq",
-  "date": "2026-12-17",
-  "verdict": "상승",
-  "votes": "52개 모델 중 19개가 상승",
-  "rank": 4,
   "today": false
  },
  {
