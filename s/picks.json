@@ -110,13 +110,13 @@
   "today": true
  },
  {
-  "slug": "우리금융지주",
-  "sym": "우리금융지주",
+  "slug": "삼양식품",
+  "sym": "삼양식품",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
-  "votes": "52개 모델 중 51개가 상승",
+  "votes": "52개 모델 중 37개가 상승",
   "rank": 1,
   "today": true
  },
@@ -125,21 +125,10 @@
   "sym": "KT&G",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-18",
-  "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
+  "date": "2026-12-19",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 2,
-  "today": true
- },
- {
-  "slug": "기업은행",
-  "sym": "기업은행",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-12-18",
-  "verdict": "상승",
-  "votes": "52개 모델 중 38개가 상승",
-  "rank": 3,
   "today": true
  },
  {
@@ -147,20 +136,31 @@
   "sym": "KODEX은행",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
+  "votes": "52개 모델 중 41개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "두산밥캣",
+  "sym": "두산밥캣",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-19",
+  "verdict": "상승",
+  "votes": "52개 모델 중 38개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "삼양식품",
-  "sym": "삼양식품",
+  "slug": "기업은행",
+  "sym": "기업은행",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
-  "votes": "52개 모델 중 43개가 상승",
+  "votes": "52개 모델 중 41개가 상승",
   "rank": 5,
   "today": true
  },
@@ -169,9 +169,9 @@
   "sym": "KOSPI",
   "ko": "코스피",
   "market": "index",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
-  "votes": "52개 모델 중 상승 19 · 하락 22",
+  "votes": "52개 모델 중 상승 30 · 하락 9",
   "rank": null,
   "today": true
  },
@@ -180,9 +180,9 @@
   "sym": "KOSDAQ",
   "ko": "코스닥",
   "market": "index",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "verdict": "상승",
-  "votes": "52개 모델 중 상승 20 · 하락 11",
+  "votes": "52개 모델 중 상승 11 · 하락 15",
   "rank": null,
   "today": true
  },
@@ -261,6 +261,17 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "우리금융지주",
+  "sym": "우리금융지주",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-18",
+  "verdict": "상승",
+  "votes": "52개 모델 중 51개가 상승",
+  "rank": 1,
   "today": false
  },
  {
@@ -998,17 +1009,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 22개가 상승",
   "rank": 4,
-  "today": false
- },
- {
-  "slug": "두산밥캣",
-  "sym": "두산밥캣",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-12-02",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 5,
   "today": false
  },
  {
