@@ -1,46 +1,13 @@
 [
  {
-  "slug": "JUP",
-  "sym": "JUP",
-  "ko": "주피터",
-  "market": "upbit",
-  "date": "2026-12-17",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 1,
-  "today": true
- },
- {
-  "slug": "SUI",
-  "sym": "SUI",
-  "ko": "수이",
-  "market": "upbit",
-  "date": "2026-12-17",
-  "verdict": "상승",
-  "votes": "52개 모델 중 43개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "ZAMA",
-  "sym": "ZAMA",
-  "ko": "자마",
-  "market": "upbit",
-  "date": "2026-12-17",
-  "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
   "slug": "KITE",
   "sym": "KITE",
   "ko": "카이트",
   "market": "upbit",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
-  "rank": 4,
+  "votes": "52개 모델 중 37개가 상승",
+  "rank": 1,
   "today": true
  },
  {
@@ -48,9 +15,42 @@
   "sym": "STX",
   "ko": "스택스",
   "market": "upbit",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "verdict": "상승",
-  "votes": "52개 모델 중 38개가 상승",
+  "votes": "52개 모델 중 42개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "NEAR",
+  "sym": "NEAR",
+  "ko": "니어프로토콜",
+  "market": "upbit",
+  "date": "2026-12-18",
+  "verdict": "상승",
+  "votes": "52개 모델 중 36개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "PENDLE",
+  "sym": "PENDLE",
+  "ko": "펜들",
+  "market": "upbit",
+  "date": "2026-12-18",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "MNT",
+  "sym": "MNT",
+  "ko": "맨틀",
+  "market": "upbit",
+  "date": "2026-12-18",
+  "verdict": "상승",
+  "votes": "52개 모델 중 42개가 상승",
   "rank": 5,
   "today": true
  },
@@ -264,6 +264,39 @@
   "today": false
  },
  {
+  "slug": "JUP",
+  "sym": "JUP",
+  "ko": "주피터",
+  "market": "upbit",
+  "date": "2026-12-17",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "SUI",
+  "sym": "SUI",
+  "ko": "수이",
+  "market": "upbit",
+  "date": "2026-12-17",
+  "verdict": "상승",
+  "votes": "52개 모델 중 43개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "ZAMA",
+  "sym": "ZAMA",
+  "ko": "자마",
+  "market": "upbit",
+  "date": "2026-12-17",
+  "verdict": "상승",
+  "votes": "52개 모델 중 35개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
   "slug": "RUSSELL2000",
   "sym": "RUSSELL2000",
   "ko": "러셀2000",
@@ -305,17 +338,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 35개가 상승",
   "rank": 3,
-  "today": false
- },
- {
-  "slug": "NEAR",
-  "sym": "NEAR",
-  "ko": "니어프로토콜",
-  "market": "upbit",
-  "date": "2026-12-16",
-  "verdict": "상승",
-  "votes": "52개 모델 중 39개가 상승",
-  "rank": 4,
   "today": false
  },
  {
@@ -569,17 +591,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 35개가 상승",
   "rank": 5,
-  "today": false
- },
- {
-  "slug": "MNT",
-  "sym": "MNT",
-  "ko": "맨틀",
-  "market": "upbit",
-  "date": "2026-12-10",
-  "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 1,
   "today": false
  },
  {
@@ -954,17 +965,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 44개가 상승",
   "rank": 1,
-  "today": false
- },
- {
-  "slug": "PENDLE",
-  "sym": "PENDLE",
-  "ko": "펜들",
-  "market": "upbit",
-  "date": "2026-12-02",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 4,
   "today": false
  },
  {
