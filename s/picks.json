@@ -59,32 +59,21 @@
   "sym": "GILEAD",
   "ko": "길리어드",
   "market": "nasdaq",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "verdict": "상승",
-  "votes": "52개 모델 중 26개가 상승",
+  "votes": "52개 모델 중 44개가 상승",
   "rank": 1,
   "today": true
  },
  {
-  "slug": "COSTCO",
-  "sym": "COSTCO",
-  "ko": "코스트코",
+  "slug": "SANDISK",
+  "sym": "SANDISK",
+  "ko": "샌디스크",
   "market": "nasdaq",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "verdict": "상승",
-  "votes": "52개 모델 중 26개가 상승",
+  "votes": "52개 모델 중 36개가 상승",
   "rank": 2,
-  "today": true
- },
- {
-  "slug": "ADOBE",
-  "sym": "ADOBE",
-  "ko": "어도비",
-  "market": "nasdaq",
-  "date": "2026-12-22",
-  "verdict": "상승",
-  "votes": "52개 모델 중 24개가 상승",
-  "rank": 3,
   "today": true
  },
  {
@@ -92,20 +81,31 @@
   "sym": "ASTERA_LABS",
   "ko": "아스테라 랩스",
   "market": "nasdaq",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "verdict": "상승",
-  "votes": "52개 모델 중 13개가 상승",
+  "votes": "52개 모델 중 31개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "ADOBE",
+  "sym": "ADOBE",
+  "ko": "어도비",
+  "market": "nasdaq",
+  "date": "2026-12-23",
+  "verdict": "상승",
+  "votes": "52개 모델 중 28개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "STRATEGY",
-  "sym": "STRATEGY",
-  "ko": "스트래티지",
+  "slug": "MARRIOTT",
+  "sym": "MARRIOTT",
+  "ko": "메리어트",
   "market": "nasdaq",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "verdict": "상승",
-  "votes": "52개 모델 중 25개가 상승",
+  "votes": "52개 모델 중 11개가 상승",
   "rank": 5,
   "today": true
  },
@@ -264,6 +264,28 @@
   "today": false
  },
  {
+  "slug": "COSTCO",
+  "sym": "COSTCO",
+  "ko": "코스트코",
+  "market": "nasdaq",
+  "date": "2026-12-22",
+  "verdict": "상승",
+  "votes": "52개 모델 중 26개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "STRATEGY",
+  "sym": "STRATEGY",
+  "ko": "스트래티지",
+  "market": "nasdaq",
+  "date": "2026-12-22",
+  "verdict": "상승",
+  "votes": "52개 모델 중 25개가 상승",
+  "rank": 5,
+  "today": false
+ },
+ {
   "slug": "아모레퍼시픽",
   "sym": "아모레퍼시픽",
   "ko": "",
@@ -316,17 +338,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 39개가 상승",
   "rank": 3,
-  "today": false
- },
- {
-  "slug": "SANDISK",
-  "sym": "SANDISK",
-  "ko": "샌디스크",
-  "market": "nasdaq",
-  "date": "2026-12-19",
-  "verdict": "상승",
-  "votes": "52개 모델 중 17개가 상승",
-  "rank": 4,
   "today": false
  },
  {
