@@ -4,9 +4,9 @@
   "sym": "MNT",
   "ko": "맨틀",
   "market": "upbit",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "verdict": "상승",
-  "votes": "52개 모델 중 33개가 상승",
+  "votes": "52개 모델 중 40개가 상승",
   "rank": 1,
   "today": true
  },
@@ -15,32 +15,10 @@
   "sym": "ONDO",
   "ko": "온도파이낸스",
   "market": "upbit",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
+  "votes": "52개 모델 중 45개가 상승",
   "rank": 2,
-  "today": true
- },
- {
-  "slug": "COMP",
-  "sym": "COMP",
-  "ko": "컴파운드",
-  "market": "upbit",
-  "date": "2026-12-21",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "CVC",
-  "sym": "CVC",
-  "ko": "시빅",
-  "market": "upbit",
-  "date": "2026-12-21",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 4,
   "today": true
  },
  {
@@ -48,9 +26,31 @@
   "sym": "KITE",
   "ko": "카이트",
   "market": "upbit",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
+  "votes": "52개 모델 중 42개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "AHT",
+  "sym": "AHT",
+  "ko": "아하토큰",
+  "market": "upbit",
+  "date": "2026-12-22",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "DATA",
+  "sym": "DATA",
+  "ko": "데이터네트워크",
+  "market": "upbit",
+  "date": "2026-12-22",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
   "today": true
  },
@@ -264,6 +264,28 @@
   "today": false
  },
  {
+  "slug": "COMP",
+  "sym": "COMP",
+  "ko": "컴파운드",
+  "market": "upbit",
+  "date": "2026-12-21",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "CVC",
+  "sym": "CVC",
+  "ko": "시빅",
+  "market": "upbit",
+  "date": "2026-12-21",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": false
+ },
+ {
   "slug": "DOW",
   "sym": "DOW",
   "ko": "다우존스",
@@ -338,17 +360,6 @@
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 1,
-  "today": false
- },
- {
-  "slug": "AHT",
-  "sym": "AHT",
-  "ko": "아하토큰",
-  "market": "upbit",
-  "date": "2026-12-20",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 2,
   "today": false
  },
  {
@@ -1394,17 +1405,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 34개가 상승",
   "rank": 2,
-  "today": false
- },
- {
-  "slug": "DATA",
-  "sym": "DATA",
-  "ko": "데이터네트워크",
-  "market": "upbit",
-  "date": "2026-11-24",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 5,
   "today": false
  },
  {
