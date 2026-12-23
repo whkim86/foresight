@@ -1,13 +1,24 @@
 [
  {
-  "slug": "MNT",
-  "sym": "MNT",
-  "ko": "맨틀",
+  "slug": "CVC",
+  "sym": "CVC",
+  "ko": "시빅",
   "market": "upbit",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "verdict": "상승",
-  "votes": "52개 모델 중 40개가 상승",
+  "votes": "52개 모델 중 37개가 상승",
   "rank": 1,
+  "today": true
+ },
+ {
+  "slug": "NEAR",
+  "sym": "NEAR",
+  "ko": "니어프로토콜",
+  "market": "upbit",
+  "date": "2026-12-23",
+  "verdict": "상승",
+  "votes": "52개 모델 중 32개가 상승",
+  "rank": 2,
   "today": true
  },
  {
@@ -15,20 +26,9 @@
   "sym": "ONDO",
   "ko": "온도파이낸스",
   "market": "upbit",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "verdict": "상승",
-  "votes": "52개 모델 중 45개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "KITE",
-  "sym": "KITE",
-  "ko": "카이트",
-  "market": "upbit",
-  "date": "2026-12-22",
-  "verdict": "상승",
-  "votes": "52개 모델 중 42개가 상승",
+  "votes": "52개 모델 중 35개가 상승",
   "rank": 3,
   "today": true
  },
@@ -37,18 +37,18 @@
   "sym": "AHT",
   "ko": "아하토큰",
   "market": "upbit",
-  "date": "2026-12-22",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
+  "date": "2026-12-23",
+  "verdict": "상승",
+  "votes": "52개 모델 중 36개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "DATA",
-  "sym": "DATA",
-  "ko": "데이터네트워크",
+  "slug": "ORDER",
+  "sym": "ORDER",
+  "ko": "오덜리",
   "market": "upbit",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
@@ -264,6 +264,39 @@
   "today": false
  },
  {
+  "slug": "MNT",
+  "sym": "MNT",
+  "ko": "맨틀",
+  "market": "upbit",
+  "date": "2026-12-22",
+  "verdict": "상승",
+  "votes": "52개 모델 중 40개가 상승",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "KITE",
+  "sym": "KITE",
+  "ko": "카이트",
+  "market": "upbit",
+  "date": "2026-12-22",
+  "verdict": "상승",
+  "votes": "52개 모델 중 42개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "DATA",
+  "sym": "DATA",
+  "ko": "데이터네트워크",
+  "market": "upbit",
+  "date": "2026-12-22",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 5,
+  "today": false
+ },
+ {
   "slug": "COSTCO",
   "sym": "COSTCO",
   "ko": "코스트코",
@@ -316,17 +349,6 @@
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 3,
-  "today": false
- },
- {
-  "slug": "CVC",
-  "sym": "CVC",
-  "ko": "시빅",
-  "market": "upbit",
-  "date": "2026-12-21",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 4,
   "today": false
  },
  {
@@ -426,17 +448,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 42개가 상승",
   "rank": 2,
-  "today": false
- },
- {
-  "slug": "NEAR",
-  "sym": "NEAR",
-  "ko": "니어프로토콜",
-  "market": "upbit",
-  "date": "2026-12-18",
-  "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 3,
   "today": false
  },
  {
