@@ -55,47 +55,14 @@
   "today": true
  },
  {
-  "slug": "GILEAD",
-  "sym": "GILEAD",
-  "ko": "길리어드",
-  "market": "nasdaq",
-  "date": "2026-12-23",
-  "verdict": "상승",
-  "votes": "52개 모델 중 44개가 상승",
-  "rank": 1,
-  "today": true
- },
- {
-  "slug": "SANDISK",
-  "sym": "SANDISK",
-  "ko": "샌디스크",
-  "market": "nasdaq",
-  "date": "2026-12-23",
-  "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "ASTERA_LABS",
-  "sym": "ASTERA_LABS",
-  "ko": "아스테라 랩스",
-  "market": "nasdaq",
-  "date": "2026-12-23",
-  "verdict": "상승",
-  "votes": "52개 모델 중 31개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
   "slug": "ADOBE",
   "sym": "ADOBE",
   "ko": "어도비",
   "market": "nasdaq",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "verdict": "상승",
-  "votes": "52개 모델 중 28개가 상승",
-  "rank": 4,
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 1,
   "today": true
  },
  {
@@ -103,9 +70,42 @@
   "sym": "MARRIOTT",
   "ko": "메리어트",
   "market": "nasdaq",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "verdict": "상승",
-  "votes": "52개 모델 중 11개가 상승",
+  "votes": "52개 모델 중 43개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "SANDISK",
+  "sym": "SANDISK",
+  "ko": "샌디스크",
+  "market": "nasdaq",
+  "date": "2026-12-24",
+  "verdict": "상승",
+  "votes": "52개 모델 중 22개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "RUSSELL2000",
+  "sym": "RUSSELL2000",
+  "ko": "러셀2000",
+  "market": "nasdaq",
+  "date": "2026-12-24",
+  "verdict": "상승",
+  "votes": "52개 모델 중 32개가 상승",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "KLA",
+  "sym": "KLA",
+  "ko": "",
+  "market": "nasdaq",
+  "date": "2026-12-24",
+  "verdict": "상승",
+  "votes": "52개 모델 중 26개가 상승",
   "rank": 5,
   "today": true
  },
@@ -261,6 +261,28 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "GILEAD",
+  "sym": "GILEAD",
+  "ko": "길리어드",
+  "market": "nasdaq",
+  "date": "2026-12-23",
+  "verdict": "상승",
+  "votes": "52개 모델 중 44개가 상승",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "ASTERA_LABS",
+  "sym": "ASTERA_LABS",
+  "ko": "아스테라 랩스",
+  "market": "nasdaq",
+  "date": "2026-12-23",
+  "verdict": "상승",
+  "votes": "52개 모델 중 31개가 상승",
+  "rank": 3,
   "today": false
  },
  {
@@ -579,17 +601,6 @@
   "date": "2026-12-17",
   "verdict": "상승",
   "votes": "52개 모델 중 35개가 상승",
-  "rank": 3,
-  "today": false
- },
- {
-  "slug": "RUSSELL2000",
-  "sym": "RUSSELL2000",
-  "ko": "러셀2000",
-  "market": "nasdaq",
-  "date": "2026-12-17",
-  "verdict": "상승",
-  "votes": "52개 모델 중 30개가 상승",
   "rank": 3,
   "today": false
  },
