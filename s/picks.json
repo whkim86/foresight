@@ -55,36 +55,25 @@
   "today": true
  },
  {
-  "slug": "ADOBE",
-  "sym": "ADOBE",
-  "ko": "어도비",
-  "market": "nasdaq",
-  "date": "2026-12-24",
-  "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
-  "rank": 1,
-  "today": true
- },
- {
-  "slug": "MARRIOTT",
-  "sym": "MARRIOTT",
-  "ko": "메리어트",
-  "market": "nasdaq",
-  "date": "2026-12-24",
-  "verdict": "상승",
-  "votes": "52개 모델 중 43개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
   "slug": "SANDISK",
   "sym": "SANDISK",
   "ko": "샌디스크",
   "market": "nasdaq",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "verdict": "상승",
-  "votes": "52개 모델 중 22개가 상승",
-  "rank": 3,
+  "votes": "52개 모델 중 30개가 상승",
+  "rank": 1,
+  "today": true
+ },
+ {
+  "slug": "ADOBE",
+  "sym": "ADOBE",
+  "ko": "어도비",
+  "market": "nasdaq",
+  "date": "2026-12-25",
+  "verdict": "상승",
+  "votes": "52개 모델 중 30개가 상승",
+  "rank": 2,
   "today": true
  },
  {
@@ -92,20 +81,31 @@
   "sym": "RUSSELL2000",
   "ko": "러셀2000",
   "market": "nasdaq",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
+  "votes": "52개 모델 중 15개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "APPLIED_MATERIALS",
+  "sym": "APPLIED_MATERIALS",
+  "ko": "어플라이드 머티리얼즈",
+  "market": "nasdaq",
+  "date": "2026-12-25",
+  "verdict": "상승",
+  "votes": "52개 모델 중 14개가 상승",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "KLA",
-  "sym": "KLA",
-  "ko": "",
+  "slug": "CLEANSPARK",
+  "sym": "CLEANSPARK",
+  "ko": "클린스파크",
   "market": "nasdaq",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "verdict": "상승",
-  "votes": "52개 모델 중 26개가 상승",
+  "votes": "52개 모델 중 25개가 상승",
   "rank": 5,
   "today": true
  },
@@ -261,6 +261,28 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "MARRIOTT",
+  "sym": "MARRIOTT",
+  "ko": "메리어트",
+  "market": "nasdaq",
+  "date": "2026-12-24",
+  "verdict": "상승",
+  "votes": "52개 모델 중 43개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "KLA",
+  "sym": "KLA",
+  "ko": "",
+  "market": "nasdaq",
+  "date": "2026-12-24",
+  "verdict": "상승",
+  "votes": "52개 모델 중 26개가 상승",
+  "rank": 5,
   "today": false
  },
  {
@@ -1295,17 +1317,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 18개가 상승",
   "rank": 2,
-  "today": false
- },
- {
-  "slug": "APPLIED_MATERIALS",
-  "sym": "APPLIED_MATERIALS",
-  "ko": "어플라이드 머티리얼즈",
-  "market": "nasdaq",
-  "date": "2026-11-28",
-  "verdict": "상승",
-  "votes": "52개 모델 중 33개가 상승",
-  "rank": 5,
   "today": false
  },
  {
