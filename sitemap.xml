@@ -6,11 +6,11 @@
   <url><loc>https://www.ai-sinhodeung.co.kr/terms.html</loc><lastmod>2026-12-25</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/catalog.html</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/game.html</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.ai-sinhodeung.co.kr/s/NEAR/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.ai-sinhodeung.co.kr/s/ONDO/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.ai-sinhodeung.co.kr/s/AHT/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.ai-sinhodeung.co.kr/s/EGLD/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.ai-sinhodeung.co.kr/s/POL/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.ai-sinhodeung.co.kr/s/NEAR/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.ai-sinhodeung.co.kr/s/AHT/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.ai-sinhodeung.co.kr/s/ONDO/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.ai-sinhodeung.co.kr/s/ZAMA/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.ai-sinhodeung.co.kr/s/COMP/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/SANDISK/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/ADOBE/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/RUSSELL2000/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -30,6 +30,8 @@
   <url><loc>https://www.ai-sinhodeung.co.kr/s/ETH/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/SP500/</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/TESLA/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.ai-sinhodeung.co.kr/s/EGLD/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.ai-sinhodeung.co.kr/s/POL/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/MARRIOTT/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/KLA/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/SHANGHAI/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -48,7 +50,6 @@
   <url><loc>https://www.ai-sinhodeung.co.kr/s/STRATEGY/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/%ED%95%98%EB%82%98%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.ai-sinhodeung.co.kr/s/COMP/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/DOW/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/LINDE/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/KODEX%EC%9D%80%ED%96%89/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -64,7 +65,6 @@
   <url><loc>https://www.ai-sinhodeung.co.kr/s/%EC%9A%B0%EB%A6%AC%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/JUP/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/SUI/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.ai-sinhodeung.co.kr/s/ZAMA/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/%ED%95%9C%EC%A7%84%EC%B9%BC/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/FF/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.ai-sinhodeung.co.kr/s/TIGER%EB%AF%B8%EA%B5%ADSP500/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
