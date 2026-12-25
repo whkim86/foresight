@@ -60,7 +60,7 @@
   "ko": "샌디스크",
   "market": "nasdaq",
   "date": "2026-12-25",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 30개가 상승",
   "rank": 1,
   "today": true
@@ -71,7 +71,7 @@
   "ko": "어도비",
   "market": "nasdaq",
   "date": "2026-12-25",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 30개가 상승",
   "rank": 2,
   "today": true
@@ -82,7 +82,7 @@
   "ko": "러셀2000",
   "market": "nasdaq",
   "date": "2026-12-25",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 15개가 상승",
   "rank": 3,
   "today": true
@@ -93,7 +93,7 @@
   "ko": "어플라이드 머티리얼즈",
   "market": "nasdaq",
   "date": "2026-12-25",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 14개가 상승",
   "rank": 4,
   "today": true
@@ -104,7 +104,7 @@
   "ko": "클린스파크",
   "market": "nasdaq",
   "date": "2026-12-25",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 25개가 상승",
   "rank": 5,
   "today": true
@@ -170,7 +170,7 @@
   "ko": "코스피",
   "market": "index",
   "date": "2026-12-25",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 상승 25 · 하락 20",
   "rank": null,
   "today": true
@@ -181,7 +181,7 @@
   "ko": "코스닥",
   "market": "index",
   "date": "2026-12-25",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 상승 17 · 하락 19",
   "rank": null,
   "today": true
@@ -302,7 +302,7 @@
   "ko": "",
   "market": "nasdaq",
   "date": "2026-12-24",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 26개가 상승",
   "rank": 5,
   "today": false
@@ -346,7 +346,7 @@
   "ko": "아스테라 랩스",
   "market": "nasdaq",
   "date": "2026-12-23",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 31개가 상승",
   "rank": 3,
   "today": false
@@ -445,7 +445,7 @@
   "ko": "코스트코",
   "market": "nasdaq",
   "date": "2026-12-22",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 26개가 상승",
   "rank": 2,
   "today": false
@@ -456,7 +456,7 @@
   "ko": "스트래티지",
   "market": "nasdaq",
   "date": "2026-12-22",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 25개가 상승",
   "rank": 5,
   "today": false
@@ -500,7 +500,7 @@
   "ko": "린데",
   "market": "nasdaq",
   "date": "2026-12-19",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 28개가 상승",
   "rank": 5,
   "today": false
@@ -610,7 +610,7 @@
   "ko": "마이크로소프트",
   "market": "nasdaq",
   "date": "2026-12-18",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 28개가 상승",
   "rank": 5,
   "today": false
@@ -863,7 +863,7 @@
   "ko": "비트코인 현물 피델리티",
   "market": "nasdaq",
   "date": "2026-12-11",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 29개가 상승",
   "rank": 5,
   "today": false
@@ -907,7 +907,7 @@
   "ko": "원/달러 환율",
   "market": "nasdaq",
   "date": "2026-12-09",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 18개가 상승",
   "rank": 1,
   "today": false
@@ -918,7 +918,7 @@
   "ko": "에퀴닉스",
   "market": "nasdaq",
   "date": "2026-12-09",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 30개가 상승",
   "rank": 2,
   "today": false
@@ -940,7 +940,7 @@
   "ko": "비트코인 현물 아이셰어즈",
   "market": "nasdaq",
   "date": "2026-12-09",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 28개가 상승",
   "rank": 5,
   "today": false
@@ -1171,7 +1171,7 @@
   "ko": "엔/원 환율",
   "market": "nasdaq",
   "date": "2026-12-03",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 24개가 상승",
   "rank": 5,
   "today": false
@@ -1237,7 +1237,7 @@
   "ko": "컨스텔레이션 에너지",
   "market": "nasdaq",
   "date": "2026-12-02",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 23개가 상승",
   "rank": 3,
   "today": false
@@ -1248,7 +1248,7 @@
   "ko": "몬스터 베버리지",
   "market": "nasdaq",
   "date": "2026-12-02",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 22개가 상승",
   "rank": 4,
   "today": false
@@ -1314,7 +1314,7 @@
   "ko": "마이크론",
   "market": "nasdaq",
   "date": "2026-11-28",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 18개가 상승",
   "rank": 2,
   "today": false
@@ -1457,7 +1457,7 @@
   "ko": "갤럭시 디지털",
   "market": "nasdaq",
   "date": "2026-11-25",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 26개가 상승",
   "rank": 5,
   "today": false
@@ -1721,7 +1721,7 @@
   "ko": "나스닥",
   "market": "nasdaq",
   "date": "2026-11-18",
-  "verdict": "상승",
+  "verdict": "혼돈",
   "votes": "52개 모델 중 30개가 상승",
   "rank": 4,
   "today": false
