@@ -55,13 +55,14 @@ def latest(folder, pattern="*.json"):
     return files[-1] if files else None
 
 
-def parse_votes(text):
+def parse_votes(text, verdict=None):
     """'52개 모델: 상승 (52개 중 44개)' / '52개 중 47개 상승' / '52개 모델 중 상승 38 · 하락 10' → (판정, 설명)"""
     text = text or ""
-    v = next((w for w in ("상승", "하락", "혼돈") if w in text), "혼돈")
-    m = re.search(r"(\d+)개 중 (\d+)개", text)
+    # 2026-12-25: 판정값이 따로 있으면 그대로 씀 ('52개 중 14개 상승' + 혼돈 이 '상승'으로 나오던 오류 수정)
+    v = verdict if verdict in ("상승", "하락", "혼돈") else next((w for w in ("상승", "하락", "혼돈") if w in text), "혼돈")
+    m = re.search(r"(\d+)개 중 (\d+)개(?: (상승|하락))?", text)
     if m:
-        return v, f"{m.group(1)}개 모델 중 {m.group(2)}개가 {v}"
+        return v, f"{m.group(1)}개 모델 중 {m.group(2)}개가 {m.group(3) or v}"
     m = re.search(r"(\d+)개 모델 중 상승 (\d+) · 하락 (\d+)", text)
     if m:
         return v, f"{m.group(1)}개 모델 중 상승 {m.group(2)} · 하락 {m.group(3)}"
@@ -88,7 +89,7 @@ def collect():
             sym = t.get("name") or t.get("ticker")
             ko = t.get("name_ko") or ""
             if market == "nasdaq":
-                verdict, votes = parse_votes(f"{t.get('d1_votes', '')} {t.get('d1_verdict', '')}")
+                verdict, votes = parse_votes(t.get("d1_votes"), t.get("d1_verdict"))
             else:
                 verdict, votes = parse_votes(t.get("cross"))
             add(dict(slug=sym, sym=sym, ko=ko if ko != sym else "", market=market, date=d["date"], verdict=verdict,
@@ -100,7 +101,7 @@ def collect():
                 if x.get("name") not in INDEX_SLUG:
                     continue
                 slug, ko = INDEX_SLUG[x["name"]]
-                verdict, votes = parse_votes(f"{x.get('detail', '')} {x.get('d1', '')}")
+                verdict, votes = parse_votes(x.get("detail"), x.get("d1"))
                 add(dict(slug=slug, sym=slug, ko=ko, market="index", date=d["date"], verdict=verdict, votes=votes,
                          chart=lit(x.get("chart")), reason="", today=True))
 
