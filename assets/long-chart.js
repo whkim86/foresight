@@ -344,12 +344,21 @@
       if (pref.log) try { chart.priceScale("right", 1).applyOptions({ mode: LW.PriceScaleMode.Normal }); } catch (e) { /* 아래 칸 없음 */ }
       const panes = chart.panes(); if (panes[1]) panes[1].setHeight(Math.round(L.el.chart.clientHeight * 0.26));
     }
+    const BR = !RJ && pref.rules && L.rules && L.rules.brk && !D.after.length ? L.rules.brk : null;  // 새 저항선이 없어도 방금 돌파한 추세선은 그림 (2026-12-25)
+    if (BR) {
+      const inBars = new Set(bars.map((b) => b.time)), pts = (BR.line || []).filter((a) => inBars.has(a[0])).map((a) => ({ time: a[0], value: a[1] }));
+      if (pts.length > 1) {
+        const bs = line("#C99700", { lineWidth: 2 }); bs.setData(pts);
+        if (LW.createSeriesMarkers && inBars.has(BR.d)) LW.createSeriesMarkers(bs, [{ time: BR.d, position: "belowBar", color: "#C99700", shape: "arrowUp", text: BR.name + " 돌파" }]);
+      }
+    }
     if (RJ) {  // 📐 차트 분석 선·태그·예상 흐름
       const pt = (a) => ({ time: a[0], value: a[1] });
       const haveT = new Set(bars.map((b) => b.time));  // 주봉일 때는 봉이 있는 날·앞날만 (없는 날짜가 끼면 축이 벌어짐)
       const ok = (arr) => arr.filter((a, i) => a && a[0] && (!wk || i === 0 || i === arr.length - 1 || haveT.has(a[0]) || a[0] > lastT)).map(pt).sort((x, y) => (x.time < y.time ? -1 : 1));
       const rl = (color, o) => line(color, Object.assign({ lineWidth: 2 }, o || {}));
       rl("#7C4DFF", { lineWidth: 2.5 }).setData(ok(RJ.res));
+      if (RJ.brk && RJ.brk.line) rl("#C99700", { lineWidth: 2 }).setData(ok(RJ.brk.line));  // 돌파한 추세선 (2026-12-25)
       if (RJ.sup && RJ.sup.length) rl("#1E9E6A", { lineStyle: LW.LineStyle.Dashed }).setData(ok(RJ.sup));
       rl("#1E9E6A", { lineStyle: LW.LineStyle.LargeDashed }).setData(ok(RJ.up));
       rl("#E5484D", { lineStyle: LW.LineStyle.LargeDashed }).setData(ok(RJ.dn));
@@ -660,6 +669,8 @@
           html += `<p style="margin:10px 0 4px;font-weight:600">🔎 패턴 점검</p><div class="cr-grid">${c.grid.map((g) => `<div class="${g.side === "off" ? "off" : ""}" style="${gc[g.side] ? "border-color:" + gc[g.side] : ""}"><span>${escH(g.name)}</span><b style="color:${gc[g.side] || "var(--muted)"}">${escH(g.word.replace(" (형성 중)", ""))}</b></div>`).join("")}</div>`;
         }
         html += newpatHtml(c.newpat);
+        const tips = Object.entries(c.tips || {});  // ⭐ 우선 볼 패턴 · ⚠️ 주의 (시장별 5년 검증, 2026-12-25)
+        if (tips.length) html += `<ul class="cr-npd">${tips.map(([k, x]) => `<li>${x[0] === "good" ? "⭐" : "⚠️"} <b>${escH(k)}</b> — ${escH(x[1])}</li>`).join("")}</ul>`;
         html += `<ul class="cr-list">${Object.entries(sc.checklist || {}).map(([k, x]) => `<li>${x ? "✅" : "▫️"} ${escH(k)}</li>`).join("")}</ul>`;
         if (sc.warnings && sc.warnings.length) html += `<ul class="cr-warn">${sc.warnings.map((w) => `<li>⚠️ ${escH(w)}</li>`).join("")}</ul>`;
       }
@@ -760,6 +771,7 @@
   .lc-strip button{font:inherit;font-size:12px;line-height:1.3;padding:3px 8px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;white-space:nowrap}
   .lc-strip .off{opacity:.55;font-size:11.5px}.lc-strip .sep{width:1px;background:var(--line);margin:0 2px}
   .lc-strip .u{background:#E5484D;border-color:#E5484D;color:#fff;font-weight:600}.lc-strip .d{background:#3B6FE0;border-color:#3B6FE0;color:#fff;font-weight:600}
+  .lc-strip .w{border-color:#C99700;color:#8A6500;font-weight:600;background:color-mix(in srgb,#C99700 16%,var(--surface))}
   .lc-strip .uh{border-color:#E5484D;color:#C0242F;font-weight:600;background:repeating-linear-gradient(135deg,rgba(229,72,77,.28) 0 3px,transparent 3px 7px)}
   .lc-strip .dh{border-color:#3B6FE0;color:#1D4FB0;font-weight:600;background:repeating-linear-gradient(135deg,rgba(59,111,224,.28) 0 3px,transparent 3px 7px)}
   .cr-flash{animation:crf 1.6s ease-out}@keyframes crf{0%,40%{box-shadow:0 0 0 3px #C99700}100%{box-shadow:0 0 0 0 transparent}}`;
@@ -780,11 +792,12 @@
     if (!card) return;
     let el = card.querySelector(".lc-strip");
     if (!rj || !rj.card || !(rj.card.grid || []).length) { if (el) el.remove(); return; }
-    const items = stripItems(rj.card);
+    const items = stripItems(rj.card), tips = rj.card.tips || {};
+    items.forEach((x) => { const tp = tips[x.key]; if (tp) { x.t = (tp[0] === "good" ? "⭐ " : "⚠️ ") + x.t; if (tp[0] === "warn") x.cls = "w"; } });
     let html = "", seenOff = false;
     items.forEach((x) => {
       if (x.cls === "off" && !seenOff) { seenOff = true; if (html) html += '<span class="sep"></span>'; }
-      const tip = x.cls === "u" || x.cls === "d" ? "해당" : x.cls === "off" ? "아님" : "근접 (가능성·완성 직전)";
+      const tip = x.cls === "w" ? "돌파했지만 주의" : x.cls === "u" || x.cls === "d" ? "해당" : x.cls === "off" ? "아님" : "근접 (가능성·완성 직전)";
       html += `<button type="button" class="${x.cls}" data-k="${escH(x.key)}" title="${escH(x.key)} · ${tip} — 누르면 오른쪽 설명으로">${escH(x.t)}</button>`;
     });
     if (!el) {
