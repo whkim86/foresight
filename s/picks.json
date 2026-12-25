@@ -55,58 +55,25 @@
   "today": true
  },
  {
-  "slug": "SANDISK",
-  "sym": "SANDISK",
-  "ko": "샌디스크",
+  "slug": "JPY_KRW",
+  "sym": "JPY_KRW",
+  "ko": "엔/원 환율",
   "market": "nasdaq",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 30개가 상승",
+  "votes": "52개 모델 중 14개가 상승",
   "rank": 1,
   "today": true
  },
  {
-  "slug": "ADOBE",
-  "sym": "ADOBE",
-  "ko": "어도비",
+  "slug": "USD_KRW",
+  "sym": "USD_KRW",
+  "ko": "원/달러 환율",
   "market": "nasdaq",
-  "date": "2026-12-25",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 30개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "RUSSELL2000",
-  "sym": "RUSSELL2000",
-  "ko": "러셀2000",
-  "market": "nasdaq",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "verdict": "혼돈",
   "votes": "52개 모델 중 15개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "APPLIED_MATERIALS",
-  "sym": "APPLIED_MATERIALS",
-  "ko": "어플라이드 머티리얼즈",
-  "market": "nasdaq",
-  "date": "2026-12-25",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 14개가 상승",
-  "rank": 4,
-  "today": true
- },
- {
-  "slug": "CLEANSPARK",
-  "sym": "CLEANSPARK",
-  "ko": "클린스파크",
-  "market": "nasdaq",
-  "date": "2026-12-25",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 25개가 상승",
-  "rank": 5,
+  "rank": 2,
   "today": true
  },
  {
@@ -261,6 +228,61 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "SANDISK",
+  "sym": "SANDISK",
+  "ko": "샌디스크",
+  "market": "nasdaq",
+  "date": "2026-12-25",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 30개가 상승",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "ADOBE",
+  "sym": "ADOBE",
+  "ko": "어도비",
+  "market": "nasdaq",
+  "date": "2026-12-25",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 30개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "RUSSELL2000",
+  "sym": "RUSSELL2000",
+  "ko": "러셀2000",
+  "market": "nasdaq",
+  "date": "2026-12-25",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 15개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "APPLIED_MATERIALS",
+  "sym": "APPLIED_MATERIALS",
+  "ko": "어플라이드 머티리얼즈",
+  "market": "nasdaq",
+  "date": "2026-12-25",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 14개가 상승",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "CLEANSPARK",
+  "sym": "CLEANSPARK",
+  "ko": "클린스파크",
+  "market": "nasdaq",
+  "date": "2026-12-25",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 25개가 상승",
+  "rank": 5,
   "today": false
  },
  {
@@ -902,17 +924,6 @@
   "today": false
  },
  {
-  "slug": "USD_KRW",
-  "sym": "USD_KRW",
-  "ko": "원/달러 환율",
-  "market": "nasdaq",
-  "date": "2026-12-09",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 18개가 상승",
-  "rank": 1,
-  "today": false
- },
- {
   "slug": "EQUINIX",
   "sym": "EQUINIX",
   "ko": "에퀴닉스",
@@ -1163,17 +1174,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 42개가 상승",
   "rank": 2,
-  "today": false
- },
- {
-  "slug": "JPY_KRW",
-  "sym": "JPY_KRW",
-  "ko": "엔/원 환율",
-  "market": "nasdaq",
-  "date": "2026-12-03",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 24개가 상승",
-  "rank": 5,
   "today": false
  },
  {
