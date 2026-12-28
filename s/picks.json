@@ -55,25 +55,14 @@
   "today": true
  },
  {
-  "slug": "SANDISK",
-  "sym": "SANDISK",
-  "ko": "샌디스크",
-  "market": "nasdaq",
-  "date": "2026-12-25",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 30개가 상승",
-  "rank": 1,
-  "today": true
- },
- {
   "slug": "ADOBE",
   "sym": "ADOBE",
   "ko": "어도비",
   "market": "nasdaq",
-  "date": "2026-12-25",
+  "date": "2026-12-29",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 30개가 상승",
-  "rank": 2,
+  "votes": "52개 모델 중 31개가 상승",
+  "rank": 1,
   "today": true
  },
  {
@@ -81,10 +70,32 @@
   "sym": "RUSSELL2000",
   "ko": "러셀2000",
   "market": "nasdaq",
-  "date": "2026-12-25",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 15개가 상승",
+  "date": "2026-12-29",
+  "verdict": "상승",
+  "votes": "52개 모델 중 35개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "SANDISK",
+  "sym": "SANDISK",
+  "ko": "샌디스크",
+  "market": "nasdaq",
+  "date": "2026-12-29",
+  "verdict": "상승",
+  "votes": "52개 모델 중 34개가 상승",
   "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "AIRBNB",
+  "sym": "AIRBNB",
+  "ko": "에어비앤비",
+  "market": "nasdaq",
+  "date": "2026-12-29",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 25개가 상승",
+  "rank": 4,
   "today": true
  },
  {
@@ -92,20 +103,9 @@
   "sym": "APPLIED_MATERIALS",
   "ko": "어플라이드 머티리얼즈",
   "market": "nasdaq",
-  "date": "2026-12-25",
+  "date": "2026-12-29",
   "verdict": "혼돈",
-  "votes": "52개 모델 중 14개가 상승",
-  "rank": 4,
-  "today": true
- },
- {
-  "slug": "CLEANSPARK",
-  "sym": "CLEANSPARK",
-  "ko": "클린스파크",
-  "market": "nasdaq",
-  "date": "2026-12-25",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 25개가 상승",
+  "votes": "52개 모델 중 29개가 상승",
   "rank": 5,
   "today": true
  },
@@ -261,6 +261,17 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 상승 26 · 하락 7",
   "rank": null,
+  "today": false
+ },
+ {
+  "slug": "CLEANSPARK",
+  "sym": "CLEANSPARK",
+  "ko": "클린스파크",
+  "market": "nasdaq",
+  "date": "2026-12-25",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 25개가 상승",
+  "rank": 5,
   "today": false
  },
  {
