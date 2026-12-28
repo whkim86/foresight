@@ -347,8 +347,10 @@ function pickRef(pd,coins){
     if(ok) near++;
   });
   if(p!=null&&coins.length&&near/coins.length>=0.3) return {ref:pd,mismatch:false};
+  /* 미국 휴장 다음 날: 환율 등 몇 개만 하루 앞선 날짜라, 종목 30% 이상이 쓰는 날짜가 있으면 그중에서만 고름 (2026-12-27) */
+  var main=dates.filter(function(d0){return cnt[d0]>=coins.length*0.3});
   var t0=todayIdx(), best=null, bd=1e9;
-  dates.forEach(function(d0){ var x=Math.abs(wrapDelta(dayIndex(d0)-t0)); if(x<bd){bd=x;best=d0;} });
+  (main.length?main:dates).forEach(function(d0){ var x=Math.abs(wrapDelta(dayIndex(d0)-t0)); if(x<bd){bd=x;best=d0;} });
   if(best&&bd<=10) return {ref:best,mismatch:true};
   var modal=dates.slice().sort(function(a,b){return cnt[b]-cnt[a]})[0];
   return {ref:modal||pd,mismatch:(modal||pd)!==pd};
