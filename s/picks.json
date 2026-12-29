@@ -110,25 +110,36 @@
   "today": true
  },
  {
-  "slug": "삼양식품",
-  "sym": "삼양식품",
+  "slug": "KODEX골드선물H",
+  "sym": "KODEX골드선물H",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-29",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
+  "date": "2026-12-30",
+  "verdict": "상승",
+  "votes": "52개 모델 중 35개가 상승",
   "rank": 1,
   "today": true
  },
  {
-  "slug": "삼성SDI",
-  "sym": "삼성SDI",
+  "slug": "코웨이",
+  "sym": "코웨이",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "verdict": "상승",
-  "votes": "52개 모델 중 33개가 상승",
+  "votes": "52개 모델 중 34개가 상승",
   "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "아모레퍼시픽",
+  "sym": "아모레퍼시픽",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-30",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 3,
   "today": true
  },
  {
@@ -136,32 +147,43 @@
   "sym": "KT&G",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-29",
-  "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "TIGER반도체TOP10",
-  "sym": "TIGER반도체TOP10",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-12-29",
-  "verdict": "상승",
-  "votes": "52개 모델 중 34개가 상승",
+  "date": "2026-12-30",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 4,
   "today": true
  },
  {
-  "slug": "포스코퓨처엠",
-  "sym": "포스코퓨처엠",
+  "slug": "SHANGHAI",
+  "sym": "SHANGHAI",
   "ko": "",
   "market": "kospi",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
+  "today": true
+ },
+ {
+  "slug": "KOSPI",
+  "sym": "KOSPI",
+  "ko": "코스피",
+  "market": "index",
+  "date": "2026-12-30",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 상승 10 · 하락 25",
+  "rank": null,
+  "today": true
+ },
+ {
+  "slug": "KOSDAQ",
+  "sym": "KOSDAQ",
+  "ko": "코스닥",
+  "market": "index",
+  "date": "2026-12-30",
+  "verdict": "혼돈",
+  "votes": "52개 모델 중 상승 13 · 하락 21",
+  "rank": null,
   "today": true
  },
  {
@@ -242,6 +264,50 @@
   "today": false
  },
  {
+  "slug": "삼양식품",
+  "sym": "삼양식품",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-29",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 1,
+  "today": false
+ },
+ {
+  "slug": "삼성SDI",
+  "sym": "삼성SDI",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-29",
+  "verdict": "상승",
+  "votes": "52개 모델 중 33개가 상승",
+  "rank": 2,
+  "today": false
+ },
+ {
+  "slug": "TIGER반도체TOP10",
+  "sym": "TIGER반도체TOP10",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-29",
+  "verdict": "상승",
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 4,
+  "today": false
+ },
+ {
+  "slug": "포스코퓨처엠",
+  "sym": "포스코퓨처엠",
+  "ko": "",
+  "market": "kospi",
+  "date": "2026-12-29",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 5,
+  "today": false
+ },
+ {
   "slug": "대한항공",
   "sym": "대한항공",
   "ko": "",
@@ -250,28 +316,6 @@
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
-  "today": false
- },
- {
-  "slug": "KOSPI",
-  "sym": "KOSPI",
-  "ko": "코스피",
-  "market": "index",
-  "date": "2026-12-25",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 25 · 하락 20",
-  "rank": null,
-  "today": false
- },
- {
-  "slug": "KOSDAQ",
-  "sym": "KOSDAQ",
-  "ko": "코스닥",
-  "market": "index",
-  "date": "2026-12-25",
-  "verdict": "혼돈",
-  "votes": "52개 모델 중 상승 17 · 하락 19",
-  "rank": null,
   "today": false
  },
  {
@@ -451,17 +495,6 @@
   "today": false
  },
  {
-  "slug": "SHANGHAI",
-  "sym": "SHANGHAI",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-12-24",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 4,
-  "today": false
- },
- {
   "slug": "GILEAD",
   "sym": "GILEAD",
   "ko": "길리어드",
@@ -580,17 +613,6 @@
   "verdict": "혼돈",
   "votes": "52개 모델 중 25개가 상승",
   "rank": 5,
-  "today": false
- },
- {
-  "slug": "아모레퍼시픽",
-  "sym": "아모레퍼시픽",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-12-22",
-  "verdict": "상승",
-  "votes": "52개 모델 중 32개가 상승",
-  "rank": 3,
   "today": false
  },
  {
@@ -1232,17 +1254,6 @@
   "today": false
  },
  {
-  "slug": "코웨이",
-  "sym": "코웨이",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-12-04",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 4,
-  "today": false
- },
- {
   "slug": "LG유플러스",
   "sym": "LG유플러스",
   "ko": "",
@@ -1284,17 +1295,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 37개가 상승",
   "rank": 4,
-  "today": false
- },
- {
-  "slug": "KODEX골드선물H",
-  "sym": "KODEX골드선물H",
-  "ko": "",
-  "market": "kospi",
-  "date": "2026-12-03",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 5,
   "today": false
  },
  {
