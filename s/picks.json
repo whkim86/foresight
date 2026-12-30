@@ -4,43 +4,10 @@
   "sym": "ELSA",
   "ko": "헤이엘사",
   "market": "upbit",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "verdict": "상승",
-  "votes": "52개 모델 중 39개가 상승",
+  "votes": "52개 모델 중 38개가 상승",
   "rank": 1,
-  "today": true
- },
- {
-  "slug": "XAUT",
-  "sym": "XAUT",
-  "ko": "테더골드",
-  "market": "upbit",
-  "date": "2026-12-29",
-  "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
-  "rank": 2,
-  "today": true
- },
- {
-  "slug": "ORDER",
-  "sym": "ORDER",
-  "ko": "오덜리",
-  "market": "upbit",
-  "date": "2026-12-29",
-  "verdict": "상승",
-  "votes": "52개 모델 중 36개가 상승",
-  "rank": 3,
-  "today": true
- },
- {
-  "slug": "ATOM",
-  "sym": "ATOM",
-  "ko": "코스모스",
-  "market": "upbit",
-  "date": "2026-12-29",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 4,
   "today": true
  },
  {
@@ -48,9 +15,42 @@
   "sym": "XLM",
   "ko": "스텔라루멘",
   "market": "upbit",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "verdict": "상승",
-  "votes": "52개 모델 중 39개가 상승",
+  "votes": "52개 모델 중 34개가 상승",
+  "rank": 2,
+  "today": true
+ },
+ {
+  "slug": "XAUT",
+  "sym": "XAUT",
+  "ko": "테더골드",
+  "market": "upbit",
+  "date": "2026-12-30",
+  "verdict": "상승",
+  "votes": "52개 모델 중 41개가 상승",
+  "rank": 3,
+  "today": true
+ },
+ {
+  "slug": "ZRO",
+  "sym": "ZRO",
+  "ko": "레이어제로",
+  "market": "upbit",
+  "date": "2026-12-30",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": true
+ },
+ {
+  "slug": "ONDO",
+  "sym": "ONDO",
+  "ko": "온도파이낸스",
+  "market": "upbit",
+  "date": "2026-12-30",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
   "rank": 5,
   "today": true
  },
@@ -264,6 +264,28 @@
   "today": false
  },
  {
+  "slug": "ORDER",
+  "sym": "ORDER",
+  "ko": "오덜리",
+  "market": "upbit",
+  "date": "2026-12-29",
+  "verdict": "상승",
+  "votes": "52개 모델 중 36개가 상승",
+  "rank": 3,
+  "today": false
+ },
+ {
+  "slug": "ATOM",
+  "sym": "ATOM",
+  "ko": "코스모스",
+  "market": "upbit",
+  "date": "2026-12-29",
+  "verdict": "혼돈",
+  "votes": "52개 모델 의견이 갈렸어요",
+  "rank": 4,
+  "today": false
+ },
+ {
   "slug": "RUSSELL2000",
   "sym": "RUSSELL2000",
   "ko": "러셀2000",
@@ -382,17 +404,6 @@
   "verdict": "상승",
   "votes": "52개 모델 중 39개가 상승",
   "rank": 3,
-  "today": false
- },
- {
-  "slug": "ONDO",
-  "sym": "ONDO",
-  "ko": "온도파이낸스",
-  "market": "upbit",
-  "date": "2026-12-28",
-  "verdict": "상승",
-  "votes": "52개 모델 중 35개가 상승",
-  "rank": 4,
   "today": false
  },
  {
@@ -987,17 +998,6 @@
   "verdict": "혼돈",
   "votes": "52개 모델 의견이 갈렸어요",
   "rank": 2,
-  "today": false
- },
- {
-  "slug": "ZRO",
-  "sym": "ZRO",
-  "ko": "레이어제로",
-  "market": "upbit",
-  "date": "2026-12-11",
-  "verdict": "혼돈",
-  "votes": "52개 모델 의견이 갈렸어요",
-  "rank": 3,
   "today": false
  },
  {
